@@ -1,0 +1,15 @@
+**/.venv
+**/.git
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+**/*.egg-info
+**/.env
+p1-triage
+p3-mcp-server
+p4-case-agent
+publicacoes
+hub
+data
+p2-knowledge-base/evals/results

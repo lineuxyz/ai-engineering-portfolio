@@ -1,0 +1,202 @@
+# AI-drafted pre-labels for gold.jsonl (Claude, 2026-12-01). NOT hand labels: every row needs human review.
+# row	reason	urgency	desired_outcome	product	note
+1	not_received	medium	unknown		also billing: charged for two, received one
+2	late_delivery	low	unknown
+3	not_received	medium	unknown
+4	other	medium	unknown		paid home delivery, had to collect at the post office; could be billing
+5	wrong_or_defective	high	exchange	placa de lavadora	says urgent
+6	billing	medium	refund
+7	late_delivery	low	unknown
+8	late_delivery	medium	unknown		could be not_received: "did not arrive within the deadline"
+9	not_received	medium	information
+10	not_received	medium	unknown	cadeira	a whole unit is missing
+11	billing	high	unknown		tried to cancel many times; outcome could be refund
+12	late_delivery	medium	unknown
+13	billing	medium	refund		order cancelled by the store, waiting for the money; could be not_received
+14	not_received	high	unknown		threatens to seek legal rights
+15	wrong_or_defective	medium	unknown
+16	billing	medium	refund
+17	late_delivery	medium	unknown
+18	not_received	medium	unknown
+19	late_delivery	low	unknown
+20	wrong_or_defective	medium	refund		cancelled because it malfunctions
+21	billing	high	refund		not received, already waiting for the refund; legal threat
+22	late_delivery	medium	information
+23	not_received	medium	unknown
+24	not_received	medium	unknown		invoice never issued, so never shipped
+25	wrong_or_defective	low	unknown	dvds
+26	not_received	medium	refund		wants the product or the refund
+27	wrong_or_defective	medium	unknown		also late
+28	not_received	medium	unknown
+29	wrong_or_defective	medium	unknown	cadeira	a part is missing (flange)
+30	wrong_or_defective	high	unknown		warranty replacement also defective
+31	billing	medium	refund
+32	not_received	medium	unknown
+33	not_received	medium	unknown
+34	not_received	medium	information
+35	wrong_or_defective	medium	unknown		accessories missing, box crushed
+36	billing	medium	refund	cartucho	wrong product already returned, waiting for the refund
+37	late_delivery	low	unknown
+38	not_received	low	unknown
+39	not_received	medium	unknown		could be late_delivery
+40	wrong_or_defective	high	refund		return refused; opening a public complaint
+41	billing	medium	refund
+42	not_received	medium	unknown
+43	not_received	medium	unknown
+44	not_received	medium	unknown
+45	wrong_or_defective	high	unknown	cadeiras	safety: support broke, almost fell
+46	not_received	medium	unknown
+47	not_received	medium	unknown
+48	not_received	medium	unknown
+49	other	low	unknown	cortina	quality below expectation
+50	wrong_or_defective	medium	unknown
+51	not_received	medium	unknown	lonas para esteiras
+52	late_delivery	low	unknown		also no invoice sent
+53	not_received	medium	unknown
+54	wrong_or_defective	medium	exchange	capa
+55	wrong_or_defective	medium	unknown
+56	not_received	medium	information
+57	late_delivery	low	unknown
+58	not_received	medium	unknown
+59	not_received	medium	unknown
+60	wrong_or_defective	medium	unknown
+61	billing	medium	refund		wrong product returned, refund pending for a month
+62	late_delivery	low	unknown		sold without stock; could be other
+63	not_received	medium	unknown
+64	not_received	medium	unknown
+65	wrong_or_defective	medium	exchange	Revoflex
+66	not_received	medium	unknown	Suporte De Parede Para Sua Bicicleta
+67	late_delivery	medium	unknown
+68	not_received	medium	unknown
+69	not_received	medium	unknown	capa Case com a película
+70	wrong_or_defective	medium	unknown
+71	billing	medium	refund		wrong colour returned, refund pending; could be wrong_or_defective
+72	not_received	high	refund	balanças	alleges bad faith, disputing with the card company
+73	not_received	medium	unknown	caixa transporte
+74	other	low	unknown
+75	wrong_or_defective	medium	unknown
+76	not_received	medium	unknown	cortador de unha
+77	late_delivery	low	unknown
+78	not_received	medium	information
+79	wrong_or_defective	medium	unknown	capas
+80	not_received	medium	unknown	best whey
+81	billing	low	unknown		refund already paid; complains about how
+82	wrong_or_defective	low	unknown	tesouras	will not return it
+83	not_received	medium	unknown
+84	other	low	unknown		comment has no readable text
+85	wrong_or_defective	medium	unknown	mesa
+86	not_received	medium	unknown
+87	late_delivery	low	unknown
+88	not_received	medium	refund		no longer wants the product
+89	not_received	medium	information		asks the delivery date; could be late_delivery
+90	wrong_or_defective	high	unknown	computadores	two complaints unanswered
+91	other	medium	unknown		freight charged, had to collect at the post office; could be billing
+92	late_delivery	low	unknown
+93	not_received	medium	information
+94	wrong_or_defective	medium	unknown
+95	not_received	medium	unknown
+96	not_received	medium	information
+97	not_received	medium	unknown	transformador
+98	not_received	high	unknown		contacted three times without an answer
+99	wrong_or_defective	high	unknown	Relógio	counterfeit claim
+100	wrong_or_defective	low	unknown		keeping it
+101	billing	high	refund		not received, refund already requested; legal threat
+102	not_received	medium	unknown		late, items missing and wrong invoice
+103	not_received	medium	unknown
+104	wrong_or_defective	low	unknown	chave canivete	will keep it
+105	wrong_or_defective	medium	unknown
+106	wrong_or_defective	high	refund	carregador	counterfeit claim
+107	late_delivery	low	unknown
+108	not_received	medium	unknown
+109	not_received	medium	information
+110	wrong_or_defective	medium	unknown	progressiva
+111	not_received	medium	unknown	cartuchos de tinta preta XL	also late
+112	late_delivery	low	unknown
+113	not_received	medium	information
+114	wrong_or_defective	medium	unknown
+115	wrong_or_defective	medium	unknown
+116	not_received	medium	refund
+117	not_received	medium	unknown
+118	not_received	medium	unknown
+119	wrong_or_defective	medium	unknown	mochila
+120	wrong_or_defective	medium	unknown
+121	not_received	medium	information		asks for a position on delivery or the refund
+122	not_received	medium	unknown	tapetes
+123	not_received	medium	unknown	kit bercinho
+124	wrong_or_defective	high	unknown	cobre leito king de piquet	contacted repeatedly without an answer
+125	not_received	medium	unknown	cortina
+126	not_received	medium	unknown	lancheira
+127	late_delivery	low	unknown
+128	not_received	medium	refund		gave up and cancelled
+129	not_received	medium	unknown
+130	wrong_or_defective	medium	unknown
+131	not_received	high	unknown		charged for four, got two, nobody solves it
+132	late_delivery	low	unknown
+133	not_received	medium	unknown
+134	not_received	medium	unknown		non-delivery is implied
+135	wrong_or_defective	medium	refund
+136	billing	medium	refund
+137	wrong_or_defective	medium	exchange
+138	not_received	medium	unknown
+139	not_received	medium	unknown
+140	wrong_or_defective	high	unknown		two e-mails without an answer
+141	not_received	medium	information		asks for a position or the refund
+142	late_delivery	medium	unknown
+143	not_received	medium	refund
+144	late_delivery	medium	unknown		invoice not issued for a month; could be not_received
+145	wrong_or_defective	medium	refund	pendentes
+146	wrong_or_defective	medium	refund		waiting for the refund and the return; could be billing
+147	late_delivery	low	unknown
+148	not_received	medium	unknown
+149	other	medium	information		only says they await an answer
+150	wrong_or_defective	medium	exchange	espelho
+151	not_received	medium	refund	perfumes
+152	not_received	high	unknown		e-mails unanswered, needs it urgently
+153	not_received	medium	unknown		site shows it as delivered
+154	not_received	medium	unknown
+155	wrong_or_defective	medium	exchange
+156	not_received	medium	unknown
+157	late_delivery	low	unknown
+158	not_received	medium	unknown		text is hard to read
+159	wrong_or_defective	medium	unknown
+160	wrong_or_defective	medium	unknown	lençol sem elástico
+161	not_received	medium	unknown
+162	late_delivery	low	unknown
+163	not_received	medium	unknown
+164	not_received	medium	unknown
+165	wrong_or_defective	medium	unknown
+166	billing	medium	refund
+167	late_delivery	low	unknown
+168	not_received	medium	unknown	Incensários Quadrados em Vidro Amor
+169	billing	medium	unknown		cancelled but the store wants to ship; could be other
+170	wrong_or_defective	medium	exchange
+171	other	low	unknown
+172	late_delivery	low	unknown
+173	not_received	medium	unknown
+174	not_received	medium	unknown	pincéis
+175	wrong_or_defective	medium	unknown	relogio
+176	wrong_or_defective	high	refund		counterfeit claim
+177	not_received	medium	unknown		late with no forecast; could be late_delivery
+178	not_received	medium	unknown	blend barba de respeito
+179	wrong_or_defective	medium	unknown	mangueira
+180	wrong_or_defective	high	unknown	carregador	needs it urgently
+181	billing	high	refund		no delivery and no refund; threatens a lawsuit
+182	late_delivery	low	unknown
+183	not_received	medium	unknown	celular smartphone
+184	billing	medium	refund
+185	wrong_or_defective	medium	exchange
+186	billing	medium	refund		not delivered, refund requested; could be not_received
+187	late_delivery	low	unknown
+188	not_received	medium	information
+189	wrong_or_defective	low	unknown	grama
+190	wrong_or_defective	medium	unknown	película de vidro
+191	not_received	medium	unknown		"charged and not delivered as ordered" is vague
+192	wrong_or_defective	medium	unknown		also late
+193	not_received	medium	unknown		could be late_delivery
+194	other	low	unknown
+195	billing	medium	refund
+196	billing	medium	refund
+197	not_received	medium	information	PENDENTES
+198	not_received	medium	unknown
+199	wrong_or_defective	medium	unknown
+200	wrong_or_defective	medium	unknown

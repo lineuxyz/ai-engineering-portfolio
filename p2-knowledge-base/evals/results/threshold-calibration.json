@@ -1,0 +1,631 @@
+{
+  "label_status": "ai_drafted_unreviewed",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "note": "threshold tuned and evaluated on the same questions",
+  "strategies": {
+    "structure": {
+      "report": {
+        "threshold": 0.85,
+        "answerable_total": 50,
+        "answerable_blocked": 0,
+        "unanswerable_total": 10,
+        "unanswerable_blocked": 3,
+        "auc": 0.884
+      },
+      "scores": [
+        {
+          "question_id": "q053",
+          "answerable": false,
+          "max_vector_score": 0.8318263044409099
+        },
+        {
+          "question_id": "q060",
+          "answerable": false,
+          "max_vector_score": 0.833329041799427
+        },
+        {
+          "question_id": "q051",
+          "answerable": false,
+          "max_vector_score": 0.8438877053394669
+        },
+        {
+          "question_id": "q058",
+          "answerable": false,
+          "max_vector_score": 0.8531139405437688
+        },
+        {
+          "question_id": "q054",
+          "answerable": false,
+          "max_vector_score": 0.8535893137944623
+        },
+        {
+          "question_id": "q025",
+          "answerable": true,
+          "max_vector_score": 0.8537950006845608
+        },
+        {
+          "question_id": "q052",
+          "answerable": false,
+          "max_vector_score": 0.8588893925481688
+        },
+        {
+          "question_id": "q039",
+          "answerable": true,
+          "max_vector_score": 0.8595696175354962
+        },
+        {
+          "question_id": "q029",
+          "answerable": true,
+          "max_vector_score": 0.8627572059631348
+        },
+        {
+          "question_id": "q020",
+          "answerable": true,
+          "max_vector_score": 0.8629822392160371
+        },
+        {
+          "question_id": "q046",
+          "answerable": true,
+          "max_vector_score": 0.8639447851246913
+        },
+        {
+          "question_id": "q024",
+          "answerable": true,
+          "max_vector_score": 0.8641424856101
+        },
+        {
+          "question_id": "q038",
+          "answerable": true,
+          "max_vector_score": 0.8650369885497725
+        },
+        {
+          "question_id": "q034",
+          "answerable": true,
+          "max_vector_score": 0.8662467101583977
+        },
+        {
+          "question_id": "q055",
+          "answerable": false,
+          "max_vector_score": 0.8690174300064204
+        },
+        {
+          "question_id": "q035",
+          "answerable": true,
+          "max_vector_score": 0.8693416455584309
+        },
+        {
+          "question_id": "q057",
+          "answerable": false,
+          "max_vector_score": 0.8712966778487992
+        },
+        {
+          "question_id": "q017",
+          "answerable": true,
+          "max_vector_score": 0.8714733047171432
+        },
+        {
+          "question_id": "q007",
+          "answerable": true,
+          "max_vector_score": 0.8717053685539583
+        },
+        {
+          "question_id": "q032",
+          "answerable": true,
+          "max_vector_score": 0.8718134944272189
+        },
+        {
+          "question_id": "q022",
+          "answerable": true,
+          "max_vector_score": 0.8728598876511999
+        },
+        {
+          "question_id": "q037",
+          "answerable": true,
+          "max_vector_score": 0.8735361400756502
+        },
+        {
+          "question_id": "q056",
+          "answerable": false,
+          "max_vector_score": 0.8745352700629685
+        },
+        {
+          "question_id": "q023",
+          "answerable": true,
+          "max_vector_score": 0.8766328765968769
+        },
+        {
+          "question_id": "q036",
+          "answerable": true,
+          "max_vector_score": 0.8769525362877542
+        },
+        {
+          "question_id": "q030",
+          "answerable": true,
+          "max_vector_score": 0.8793507552340437
+        },
+        {
+          "question_id": "q006",
+          "answerable": true,
+          "max_vector_score": 0.8794620633125305
+        },
+        {
+          "question_id": "q033",
+          "answerable": true,
+          "max_vector_score": 0.8799783396740349
+        },
+        {
+          "question_id": "q013",
+          "answerable": true,
+          "max_vector_score": 0.88112473487854
+        },
+        {
+          "question_id": "q021",
+          "answerable": true,
+          "max_vector_score": 0.8813436031341553
+        },
+        {
+          "question_id": "q026",
+          "answerable": true,
+          "max_vector_score": 0.8825426241704674
+        },
+        {
+          "question_id": "q008",
+          "answerable": true,
+          "max_vector_score": 0.8830411503886506
+        },
+        {
+          "question_id": "q018",
+          "answerable": true,
+          "max_vector_score": 0.8842334220270278
+        },
+        {
+          "question_id": "q002",
+          "answerable": true,
+          "max_vector_score": 0.8842358062126894
+        },
+        {
+          "question_id": "q016",
+          "answerable": true,
+          "max_vector_score": 0.8844463962976523
+        },
+        {
+          "question_id": "q059",
+          "answerable": false,
+          "max_vector_score": 0.885634376331046
+        },
+        {
+          "question_id": "q049",
+          "answerable": true,
+          "max_vector_score": 0.886189050305544
+        },
+        {
+          "question_id": "q028",
+          "answerable": true,
+          "max_vector_score": 0.8875165514657842
+        },
+        {
+          "question_id": "q019",
+          "answerable": true,
+          "max_vector_score": 0.8883714477683898
+        },
+        {
+          "question_id": "q014",
+          "answerable": true,
+          "max_vector_score": 0.8896565503086858
+        },
+        {
+          "question_id": "q015",
+          "answerable": true,
+          "max_vector_score": 0.8932929166206285
+        },
+        {
+          "question_id": "q012",
+          "answerable": true,
+          "max_vector_score": 0.8960775136947632
+        },
+        {
+          "question_id": "q043",
+          "answerable": true,
+          "max_vector_score": 0.8963176135638221
+        },
+        {
+          "question_id": "q041",
+          "answerable": true,
+          "max_vector_score": 0.8991010965524159
+        },
+        {
+          "question_id": "q011",
+          "answerable": true,
+          "max_vector_score": 0.900279110653455
+        },
+        {
+          "question_id": "q009",
+          "answerable": true,
+          "max_vector_score": 0.902924656867981
+        },
+        {
+          "question_id": "q050",
+          "answerable": true,
+          "max_vector_score": 0.9030806364465155
+        },
+        {
+          "question_id": "q042",
+          "answerable": true,
+          "max_vector_score": 0.9052147269248962
+        },
+        {
+          "question_id": "q031",
+          "answerable": true,
+          "max_vector_score": 0.9058345500132189
+        },
+        {
+          "question_id": "q048",
+          "answerable": true,
+          "max_vector_score": 0.9059721231460571
+        },
+        {
+          "question_id": "q010",
+          "answerable": true,
+          "max_vector_score": 0.9073730381540374
+        },
+        {
+          "question_id": "q001",
+          "answerable": true,
+          "max_vector_score": 0.9102206879722807
+        },
+        {
+          "question_id": "q040",
+          "answerable": true,
+          "max_vector_score": 0.9121275000496225
+        },
+        {
+          "question_id": "q004",
+          "answerable": true,
+          "max_vector_score": 0.9124916791915894
+        },
+        {
+          "question_id": "q045",
+          "answerable": true,
+          "max_vector_score": 0.9126932945044883
+        },
+        {
+          "question_id": "q005",
+          "answerable": true,
+          "max_vector_score": 0.9135891199111938
+        },
+        {
+          "question_id": "q003",
+          "answerable": true,
+          "max_vector_score": 0.9145710025004756
+        },
+        {
+          "question_id": "q027",
+          "answerable": true,
+          "max_vector_score": 0.9265611259268438
+        },
+        {
+          "question_id": "q047",
+          "answerable": true,
+          "max_vector_score": 0.9344068247787035
+        },
+        {
+          "question_id": "q044",
+          "answerable": true,
+          "max_vector_score": 0.9504134773222263
+        }
+      ]
+    },
+    "fixed": {
+      "report": {
+        "threshold": 0.85,
+        "answerable_total": 50,
+        "answerable_blocked": 0,
+        "unanswerable_total": 10,
+        "unanswerable_blocked": 4,
+        "auc": 0.83
+      },
+      "scores": [
+        {
+          "question_id": "q058",
+          "answerable": false,
+          "max_vector_score": 0.8391814386112788
+        },
+        {
+          "question_id": "q060",
+          "answerable": false,
+          "max_vector_score": 0.8425032871953756
+        },
+        {
+          "question_id": "q053",
+          "answerable": false,
+          "max_vector_score": 0.8449083314863378
+        },
+        {
+          "question_id": "q051",
+          "answerable": false,
+          "max_vector_score": 0.8478524179546599
+        },
+        {
+          "question_id": "q029",
+          "answerable": true,
+          "max_vector_score": 0.850529271301124
+        },
+        {
+          "question_id": "q017",
+          "answerable": true,
+          "max_vector_score": 0.8535858567254775
+        },
+        {
+          "question_id": "q025",
+          "answerable": true,
+          "max_vector_score": 0.8538643891973092
+        },
+        {
+          "question_id": "q046",
+          "answerable": true,
+          "max_vector_score": 0.8564278568966489
+        },
+        {
+          "question_id": "q022",
+          "answerable": true,
+          "max_vector_score": 0.8608790636062683
+        },
+        {
+          "question_id": "q019",
+          "answerable": true,
+          "max_vector_score": 0.862578067164882
+        },
+        {
+          "question_id": "q009",
+          "answerable": true,
+          "max_vector_score": 0.8627073250587404
+        },
+        {
+          "question_id": "q054",
+          "answerable": false,
+          "max_vector_score": 0.8628978390365198
+        },
+        {
+          "question_id": "q055",
+          "answerable": false,
+          "max_vector_score": 0.8629024192211128
+        },
+        {
+          "question_id": "q038",
+          "answerable": true,
+          "max_vector_score": 0.8642658833981977
+        },
+        {
+          "question_id": "q049",
+          "answerable": true,
+          "max_vector_score": 0.8645272931738336
+        },
+        {
+          "question_id": "q024",
+          "answerable": true,
+          "max_vector_score": 0.8665793101096976
+        },
+        {
+          "question_id": "q059",
+          "answerable": false,
+          "max_vector_score": 0.8666183431972077
+        },
+        {
+          "question_id": "q034",
+          "answerable": true,
+          "max_vector_score": 0.866777642581188
+        },
+        {
+          "question_id": "q007",
+          "answerable": true,
+          "max_vector_score": 0.8679983773233503
+        },
+        {
+          "question_id": "q030",
+          "answerable": true,
+          "max_vector_score": 0.8681306917589506
+        },
+        {
+          "question_id": "q056",
+          "answerable": false,
+          "max_vector_score": 0.8692609071731567
+        },
+        {
+          "question_id": "q020",
+          "answerable": true,
+          "max_vector_score": 0.8693808472894674
+        },
+        {
+          "question_id": "q057",
+          "answerable": false,
+          "max_vector_score": 0.8708945435818758
+        },
+        {
+          "question_id": "q039",
+          "answerable": true,
+          "max_vector_score": 0.8721581697464051
+        },
+        {
+          "question_id": "q042",
+          "answerable": true,
+          "max_vector_score": 0.8732139023287475
+        },
+        {
+          "question_id": "q004",
+          "answerable": true,
+          "max_vector_score": 0.8732363657214439
+        },
+        {
+          "question_id": "q008",
+          "answerable": true,
+          "max_vector_score": 0.8733591773104947
+        },
+        {
+          "question_id": "q035",
+          "answerable": true,
+          "max_vector_score": 0.8740239218459191
+        },
+        {
+          "question_id": "q043",
+          "answerable": true,
+          "max_vector_score": 0.8744648919466347
+        },
+        {
+          "question_id": "q036",
+          "answerable": true,
+          "max_vector_score": 0.8746871016826365
+        },
+        {
+          "question_id": "q023",
+          "answerable": true,
+          "max_vector_score": 0.8747921735296043
+        },
+        {
+          "question_id": "q018",
+          "answerable": true,
+          "max_vector_score": 0.8752209283345697
+        },
+        {
+          "question_id": "q033",
+          "answerable": true,
+          "max_vector_score": 0.8758529572662228
+        },
+        {
+          "question_id": "q012",
+          "answerable": true,
+          "max_vector_score": 0.8758662491004232
+        },
+        {
+          "question_id": "q013",
+          "answerable": true,
+          "max_vector_score": 0.8760529234377803
+        },
+        {
+          "question_id": "q014",
+          "answerable": true,
+          "max_vector_score": 0.8767893836968785
+        },
+        {
+          "question_id": "q015",
+          "answerable": true,
+          "max_vector_score": 0.8770421743392944
+        },
+        {
+          "question_id": "q021",
+          "answerable": true,
+          "max_vector_score": 0.8801454305648804
+        },
+        {
+          "question_id": "q027",
+          "answerable": true,
+          "max_vector_score": 0.8803445505787931
+        },
+        {
+          "question_id": "q011",
+          "answerable": true,
+          "max_vector_score": 0.8804287528225045
+        },
+        {
+          "question_id": "q016",
+          "answerable": true,
+          "max_vector_score": 0.8807723330760994
+        },
+        {
+          "question_id": "q050",
+          "answerable": true,
+          "max_vector_score": 0.880874886408468
+        },
+        {
+          "question_id": "q040",
+          "answerable": true,
+          "max_vector_score": 0.8815765643589669
+        },
+        {
+          "question_id": "q052",
+          "answerable": false,
+          "max_vector_score": 0.8816964030265808
+        },
+        {
+          "question_id": "q028",
+          "answerable": true,
+          "max_vector_score": 0.8819021512211667
+        },
+        {
+          "question_id": "q006",
+          "answerable": true,
+          "max_vector_score": 0.8825441598892212
+        },
+        {
+          "question_id": "q026",
+          "answerable": true,
+          "max_vector_score": 0.8844316934218533
+        },
+        {
+          "question_id": "q005",
+          "answerable": true,
+          "max_vector_score": 0.8844444751739502
+        },
+        {
+          "question_id": "q002",
+          "answerable": true,
+          "max_vector_score": 0.8848600387573305
+        },
+        {
+          "question_id": "q048",
+          "answerable": true,
+          "max_vector_score": 0.8853431940078735
+        },
+        {
+          "question_id": "q032",
+          "answerable": true,
+          "max_vector_score": 0.8854547074708184
+        },
+        {
+          "question_id": "q037",
+          "answerable": true,
+          "max_vector_score": 0.8869881432961196
+        },
+        {
+          "question_id": "q010",
+          "answerable": true,
+          "max_vector_score": 0.8875046771015614
+        },
+        {
+          "question_id": "q031",
+          "answerable": true,
+          "max_vector_score": 0.8882686562378032
+        },
+        {
+          "question_id": "q001",
+          "answerable": true,
+          "max_vector_score": 0.8885276317596499
+        },
+        {
+          "question_id": "q041",
+          "answerable": true,
+          "max_vector_score": 0.8900274965158886
+        },
+        {
+          "question_id": "q044",
+          "answerable": true,
+          "max_vector_score": 0.8966415318869274
+        },
+        {
+          "question_id": "q003",
+          "answerable": true,
+          "max_vector_score": 0.9007328867038623
+        },
+        {
+          "question_id": "q045",
+          "answerable": true,
+          "max_vector_score": 0.9059259081549231
+        },
+        {
+          "question_id": "q047",
+          "answerable": true,
+          "max_vector_score": 0.9141380463283676
+        }
+      ]
+    }
+  }
+}

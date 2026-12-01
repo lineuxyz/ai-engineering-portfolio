@@ -1,0 +1,1031 @@
+{
+  "label_status": "ai_drafted_unreviewed",
+  "system": "structure/hybrid+rerank+law-quota",
+  "summary": {
+    "chunking": "structure",
+    "config": "hybrid+rerank+law-quota",
+    "questions": 60,
+    "errors": 1,
+    "recall_at_5": 1.0,
+    "correct_abstention": 1.0,
+    "false_abstention": 0.02040816326530612,
+    "citation_validity": 1.0,
+    "conflict_flag_rate": 0.9,
+    "cost_per_1000_usd": 0.5090966666666666,
+    "p50_ms": 2913.322458998664,
+    "p95_ms": 5811.947375001182
+  },
+  "results": [
+    {
+      "case_id": "q001",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.000689,
+      "latency_ms": 5531.245624999428,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q002",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0006666,
+      "latency_ms": 4856.074083998465,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q003",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.00043520000000000006,
+      "latency_ms": 3142.8102089994354,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q004",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0006451,
+      "latency_ms": 5349.365207999654,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q005",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0007166000000000001,
+      "latency_ms": 5230.821582999852,
+      "error": null,
+      "meta": {
+        "quotes_total": 3,
+        "quotes_valid": 3,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q006",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.000984,
+      "latency_ms": 6905.242583001382,
+      "error": null,
+      "meta": {
+        "quotes_total": 4,
+        "quotes_valid": 4,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q007",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0010138,
+      "latency_ms": 6659.366416000921,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q008",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0007729,
+      "latency_ms": 5809.545292000621,
+      "error": null,
+      "meta": {
+        "quotes_total": 3,
+        "quotes_valid": 3,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q009",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0006382,
+      "latency_ms": 5735.166417000073,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q010",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0007352999999999999,
+      "latency_ms": 5343.380874999639,
+      "error": null,
+      "meta": {
+        "quotes_total": 4,
+        "quotes_valid": 4,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q011",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0004846,
+      "latency_ms": 2907.604874999379,
+      "error": null,
+      "meta": {
+        "quotes_total": 5,
+        "quotes_valid": 5,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q012",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0008071,
+      "latency_ms": 4611.300541000674,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q013",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.000742,
+      "latency_ms": 5039.000083999781,
+      "error": null,
+      "meta": {
+        "quotes_total": 3,
+        "quotes_valid": 3,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q014",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0007871,
+      "latency_ms": 5811.947375001182,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q015",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003912,
+      "latency_ms": 4632.126292000976,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q016",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003045,
+      "latency_ms": 2202.555207999467,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q017",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003643,
+      "latency_ms": 2636.4742500009015,
+      "error": null,
+      "meta": {
+        "quotes_total": 3,
+        "quotes_valid": 3,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q018",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0008487000000000001,
+      "latency_ms": 4145.726832999571,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q019",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0007442999999999999,
+      "latency_ms": 4908.705291998558,
+      "error": null,
+      "meta": {
+        "quotes_total": 4,
+        "quotes_valid": 4,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q020",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0006472000000000001,
+      "latency_ms": 4258.137208000335,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "no_valid_citation",
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q021",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00045390000000000003,
+      "latency_ms": 2277.664207998896,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q022",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0004306,
+      "latency_ms": 2684.548667000854,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q023",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0008664000000000001,
+      "latency_ms": 4954.73254100034,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q024",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0008313,
+      "latency_ms": 4469.452458000887,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q025",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0004403,
+      "latency_ms": 2887.0620840007177,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q026",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00047170000000000003,
+      "latency_ms": 2277.06550000039,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q027",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0002966,
+      "latency_ms": 2069.3802919995505,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q028",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0005511,
+      "latency_ms": 3728.795541999716,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q029",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00048120000000000004,
+      "latency_ms": 4567.468458999429,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q030",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0010802,
+      "latency_ms": 4572.864792000473,
+      "error": null,
+      "meta": {
+        "quotes_total": 4,
+        "quotes_valid": 4,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q031",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003417,
+      "latency_ms": 2084.206000001359,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q032",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00047870000000000003,
+      "latency_ms": 2456.0587920004764,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q033",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0004825,
+      "latency_ms": 2059.198959001151,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q034",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0005221000000000001,
+      "latency_ms": 3317.6656249997905,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q035",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0009033000000000001,
+      "latency_ms": 5588.25408300072,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q036",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.000514,
+      "latency_ms": 3691.589666001164,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q037",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0008912,
+      "latency_ms": 4863.151540999752,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q038",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0006779,
+      "latency_ms": 4021.2050409991207,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q039",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0006949,
+      "latency_ms": 3771.2710420000803,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 2,
+        "retried": true
+      }
+    },
+    {
+      "case_id": "q040",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003908,
+      "latency_ms": 2318.4804169995914,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q041",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.000339,
+      "latency_ms": 1994.163290999495,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q042",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003917,
+      "latency_ms": 2512.173334000181,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q043",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0002876,
+      "latency_ms": 2026.5495000003284,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q044",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00024070000000000002,
+      "latency_ms": 2913.322458998664,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q045",
+      "output": null,
+      "cost_usd": 0.0,
+      "latency_ms": 7192.6974580001115,
+      "error": "LLMOutputError: Model claude-haiku-5-5 returned structured output that could not be parsed.",
+      "meta": {}
+    },
+    {
+      "case_id": "q046",
+      "output": {
+        "abstained": false,
+        "conflict": true
+      },
+      "cost_usd": 0.0008264000000000001,
+      "latency_ms": 5705.798875000255,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q047",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00034639999999999996,
+      "latency_ms": 2230.3599170008965,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q048",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.000237,
+      "latency_ms": 1910.145249999914,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q049",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.0003575,
+      "latency_ms": 2326.2357080002403,
+      "error": null,
+      "meta": {
+        "quotes_total": 1,
+        "quotes_valid": 1,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q050",
+      "output": {
+        "abstained": false,
+        "conflict": false
+      },
+      "cost_usd": 0.00036270000000000003,
+      "latency_ms": 2321.540708999237,
+      "error": null,
+      "meta": {
+        "quotes_total": 2,
+        "quotes_valid": 2,
+        "abstain_reason": null,
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q051",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 245.07666600038647,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "no_relevant_context",
+        "llm_calls": 0,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q052",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.00029120000000000003,
+      "latency_ms": 1840.3431249989808,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q053",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 278.29045799990126,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "no_relevant_context",
+        "llm_calls": 0,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q054",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.00030090000000000005,
+      "latency_ms": 1775.0095419996796,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q055",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0002675,
+      "latency_ms": 1828.816082999765,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q056",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0003415,
+      "latency_ms": 2365.6791249995877,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q057",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0002825,
+      "latency_ms": 1871.2209589994018,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q058",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0002435,
+      "latency_ms": 2008.9221670004918,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q059",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.00021160000000000002,
+      "latency_ms": 1887.4342500002967,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "model_abstained",
+        "llm_calls": 1,
+        "retried": false
+      }
+    },
+    {
+      "case_id": "q060",
+      "output": {
+        "abstained": true,
+        "conflict": false
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 270.5749160013511,
+      "error": null,
+      "meta": {
+        "quotes_total": 0,
+        "quotes_valid": 0,
+        "abstain_reason": "no_relevant_context",
+        "llm_calls": 0,
+        "retried": false
+      }
+    }
+  ]
+}

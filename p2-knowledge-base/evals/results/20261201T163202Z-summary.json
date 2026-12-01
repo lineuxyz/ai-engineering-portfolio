@@ -1,0 +1,30 @@
+{
+  "label_status": "ai_drafted_unreviewed",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "reranker_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "llm_model": "claude-haiku-5-5",
+  "timestamp": "20261201T163202Z",
+  "stage": "answer",
+  "embedder": "local",
+  "reranker": "cross-encoder",
+  "store": "pg",
+  "dataset": "evals/datasets/questions.jsonl",
+  "dataset_status": "AI-drafted, pending human review (see evals/datasets/README.md)",
+  "meaningful": true,
+  "rows": [
+    {
+      "chunking": "structure",
+      "config": "hybrid+rerank+law-quota",
+      "questions": 60,
+      "errors": 1,
+      "recall_at_5": 1.0,
+      "correct_abstention": 1.0,
+      "false_abstention": 0.02040816326530612,
+      "citation_validity": 1.0,
+      "conflict_flag_rate": 0.9,
+      "cost_per_1000_usd": 0.5090966666666666,
+      "p50_ms": 2913.322458998664,
+      "p95_ms": 5811.947375001182
+    }
+  ]
+}

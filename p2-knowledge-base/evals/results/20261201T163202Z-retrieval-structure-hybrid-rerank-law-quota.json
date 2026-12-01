@@ -1,0 +1,860 @@
+{
+  "label_status": "ai_drafted_unreviewed",
+  "system": "structure/hybrid+rerank+law-quota",
+  "summary": {
+    "chunking": "structure",
+    "config": "hybrid+rerank+law-quota",
+    "questions": 60,
+    "errors": 1,
+    "recall_at_5": 1.0,
+    "correct_abstention": 1.0,
+    "false_abstention": 0.02040816326530612,
+    "citation_validity": 1.0,
+    "conflict_flag_rate": 0.9,
+    "cost_per_1000_usd": 0.5090966666666666,
+    "p50_ms": 2913.322458998664,
+    "p95_ms": 5811.947375001182
+  },
+  "results": [
+    {
+      "case_id": "q001",
+      "output": [
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "faq#1-posso-devolver-uma-compra-feita-pelo-site-depois-de-abrir-a-caixa",
+        "cdc#art-49",
+        "politica-troca#5-produto-com-defeito",
+        "faq#5-comprei-na-loja-fisica-posso-desistir-da-compra"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 659.9245000015799,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q002",
+      "output": [
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "politica-frete#1-prazo-de-entrega",
+        "faq#1-posso-devolver-uma-compra-feita-pelo-site-depois-de-abrir-a-caixa",
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "cdc#art-49"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 172.4157090011431,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q003",
+      "output": [
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "cdc#art-49",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-troca#5-produto-com-defeito",
+        "politica-frete#4-atraso-na-entrega"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 165.45262499857927,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q004",
+      "output": [
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "politica-frete#4-atraso-na-entrega",
+        "cdc#art-49"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 180.37858299976506,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q005",
+      "output": [
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "politica-reembolso#4-prazo-para-devolver-o-dinheiro",
+        "cdc#art-49",
+        "faq#1-posso-devolver-uma-compra-feita-pelo-site-depois-de-abrir-a-caixa"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 149.43004099950485,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q006",
+      "output": [
+        "decreto-7962#art-5",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "cdc#art-54-g"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 188.60729200059723,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q007",
+      "output": [
+        "politica-troca#5-produto-com-defeito",
+        "cdc#art-26",
+        "cdc#art-18",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-garantia#4-produtos-essenciais"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 193.1596249996801,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q008",
+      "output": [
+        "politica-troca#5-produto-com-defeito",
+        "faq#6-meu-produto-chegou-com-defeito-qual-e-o-prazo-para-avisar",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "cdc#art-26"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 177.97149999933026,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q009",
+      "output": [
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "politica-frete#6-frete-na-devolucao-por-defeito-ou-produto-errado",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "cdc#art-49"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 171.57783299990115,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q010",
+      "output": [
+        "politica-troca#5-produto-com-defeito",
+        "faq#6-meu-produto-chegou-com-defeito-qual-e-o-prazo-para-avisar",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-garantia#4-produtos-essenciais",
+        "cdc#art-26"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 179.1965420015913,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q011",
+      "output": [
+        "politica-troca#5-produto-com-defeito",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-garantia#4-produtos-essenciais",
+        "cdc#art-18",
+        "faq#6-meu-produto-chegou-com-defeito-qual-e-o-prazo-para-avisar"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 181.54841700015822,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q012",
+      "output": [
+        "politica-garantia#4-produtos-essenciais",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "cdc#art-18"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 187.72562499907508,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q013",
+      "output": [
+        "politica-garantia#4-produtos-essenciais",
+        "politica-garantia#3-prazo-de-conserto",
+        "cdc#art-104-b",
+        "cdc#art-18",
+        "politica-troca#5-produto-com-defeito"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 172.24874999919848,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q014",
+      "output": [
+        "cdc#art-26",
+        "cdc#art-27",
+        "faq#6-meu-produto-chegou-com-defeito-qual-e-o-prazo-para-avisar",
+        "politica-garantia#3-prazo-de-conserto",
+        "politica-troca#5-produto-com-defeito"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 175.5165839986148,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q015",
+      "output": [
+        "cdc#art-26",
+        "cdc#art-27",
+        "cdc#art-104-a-p2",
+        "cdc#art-18",
+        "politica-garantia#3-prazo-de-conserto"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 176.91533300057927,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q016",
+      "output": [
+        "cdc#art-50",
+        "cdc#art-24",
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "cdc#art-74",
+        "politica-garantia#5-como-acionar-a-garantia"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 176.48387500048557,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q017",
+      "output": [
+        "cdc#art-50",
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "faq#7-qual-e-a-garantia-dos-eletronicos",
+        "cdc#art-24",
+        "cdc#art-47"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 174.06683400076872,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q018",
+      "output": [
+        "cdc#art-50",
+        "cdc#art-74",
+        "cdc#art-54-d",
+        "cdc#art-31",
+        "cdc#art-104-a"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 196.2374169997929,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q019",
+      "output": [
+        "cdc#art-35",
+        "politica-frete#4-atraso-na-entrega",
+        "cdc#art-39",
+        "cdc#art-49",
+        "cdc#art-54-g"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 192.9366670010495,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q020",
+      "output": [
+        "cdc#art-35",
+        "cdc#art-30",
+        "cdc#art-20",
+        "cdc#art-33",
+        "cdc#art-36"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 172.8317920005793,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q021",
+      "output": [
+        "cdc#art-31",
+        "decreto-7962#art-2",
+        "cdc#art-54-b",
+        "decreto-7962#art-3",
+        "cdc#art-43"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 165.21983299935528,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q022",
+      "output": [
+        "cdc#art-42",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "cdc#art-54-g",
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 185.04054200093378,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q023",
+      "output": [
+        "cdc#art-51",
+        "cdc#art-18",
+        "cdc#art-54-g",
+        "cdc#art-51-p2",
+        "cdc#art-47"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 182.75504099983664,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q024",
+      "output": [
+        "cdc#art-51",
+        "cdc#art-6",
+        "cdc#art-104-a",
+        "cdc#art-38",
+        "cdc#art-51-p2"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 169.02970900082437,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q025",
+      "output": [
+        "cdc#art-39",
+        "politica-frete#7-tentativas-de-entrega",
+        "politica-frete#4-atraso-na-entrega",
+        "politica-garantia#4-produtos-essenciais",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 172.90283299917064,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q026",
+      "output": [
+        "cdc#art-12",
+        "cdc#art-25",
+        "cdc#art-14",
+        "cdc#art-19",
+        "cdc#art-18"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 147.92249999845808,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q027",
+      "output": [
+        "cdc#art-27",
+        "cdc#art-70",
+        "politica-troca#5-produto-com-defeito",
+        "cdc#art-26",
+        "cdc#art-64"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 170.3806249988702,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q028",
+      "output": [
+        "cdc#art-32",
+        "cdc#art-70",
+        "politica-troca#5-produto-com-defeito",
+        "cdc#art-18",
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 193.1066249999276,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q029",
+      "output": [
+        "cdc#art-34",
+        "cdc#art-12",
+        "cdc#art-51",
+        "cdc#art-39",
+        "cdc#art-18"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 171.969375000117,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q030",
+      "output": [
+        "cdc#art-20",
+        "cdc#art-18",
+        "cdc#art-35",
+        "cdc#art-51",
+        "cdc#art-39"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 160.7998339986807,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q031",
+      "output": [
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "cdc#art-49",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "cdc#art-54-f",
+        "politica-troca#4-produtos-que-nao-podem-ser-trocados-por-preferencia"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 168.78570900007617,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q032",
+      "output": [
+        "decreto-7962#art-5",
+        "cdc#art-49",
+        "cdc#art-54-f",
+        "decreto-7962#art-4",
+        "decreto-7962#art-1"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 162.35766600038914,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q033",
+      "output": [
+        "decreto-7962#art-5",
+        "cdc#art-54-b",
+        "cdc#art-49",
+        "cdc#art-54-f",
+        "cdc#art-54-d"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 176.78470900136745,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q034",
+      "output": [
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "decreto-7962#art-5",
+        "cdc#art-49",
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "decreto-7962#art-4"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 164.15058399979898,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q035",
+      "output": [
+        "decreto-7962#art-5",
+        "cdc#art-54-f",
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "cdc#art-49"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 187.22416699893074,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q036",
+      "output": [
+        "decreto-7962#art-4",
+        "politica-troca#6-como-solicitar-a-troca-ou-a-devolucao",
+        "politica-troca#5-produto-com-defeito",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "faq#6-meu-produto-chegou-com-defeito-qual-e-o-prazo-para-avisar"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 207.8212500000518,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q037",
+      "output": [
+        "cdc#art-18",
+        "cdc#art-52",
+        "decreto-7962#art-2",
+        "cdc#art-31",
+        "cdc#art-41"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 185.09262500083423,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q038",
+      "output": [
+        "decreto-7962#art-4",
+        "cdc#art-54-g-p2",
+        "cdc#art-54-g",
+        "decreto-7962#art-6",
+        "cdc#art-54-d"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 183.4379590000026,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q039",
+      "output": [
+        "decreto-7962#art-6",
+        "decreto-7962#art-3",
+        "decreto-7962#art-4",
+        "decreto-7962#art-1",
+        "decreto-7962#art-2"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 177.2305000013148,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q040",
+      "output": [
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "faq#2-quanto-tempo-tenho-para-trocar-o-tamanho-de-uma-peca",
+        "faq#5-comprei-na-loja-fisica-posso-desistir-da-compra",
+        "politica-troca#6-como-solicitar-a-troca-ou-a-devolucao",
+        "cdc#art-18"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 173.77733300054388,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q041",
+      "output": [
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "politica-frete#6-frete-na-devolucao-por-defeito-ou-produto-errado",
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "cdc#art-54-b"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 168.24141699908068,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q042",
+      "output": [
+        "politica-troca#4-produtos-que-nao-podem-ser-trocados-por-preferencia",
+        "faq#8-posso-trocar-por-um-produto-de-valor-diferente",
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "cdc#art-18",
+        "politica-garantia#4-produtos-essenciais"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 163.2926670008601,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q043",
+      "output": [
+        "politica-troca#6-como-solicitar-a-troca-ou-a-devolucao",
+        "politica-frete#3-rastreamento",
+        "faq#3-como-acompanho-meu-pedido",
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "cdc#art-40"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 157.15699999964272,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q044",
+      "output": [
+        "faq#4-em-quanto-tempo-o-estorno-aparece-no-cartao",
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "politica-frete#1-prazo-de-entrega",
+        "politica-reembolso#5-cobranca-em-duplicidade",
+        "cdc#art-118"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 185.93212499945366,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q045",
+      "output": [
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "politica-reembolso#4-prazo-para-devolver-o-dinheiro",
+        "politica-reembolso#5-cobranca-em-duplicidade",
+        "cdc#art-49"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 186.5699999998469,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q046",
+      "output": [
+        "politica-reembolso#5-cobranca-em-duplicidade",
+        "cdc#art-42",
+        "politica-reembolso#1-quando-ha-reembolso",
+        "cdc#art-20",
+        "cdc#art-54-g"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 183.02008299906447,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q047",
+      "output": [
+        "faq#9-a-partir-de-que-valor-o-frete-e-gratis",
+        "politica-frete#2-frete-gratis",
+        "politica-frete#6-frete-na-devolucao-por-defeito-ou-produto-errado",
+        "politica-frete#4-atraso-na-entrega",
+        "cdc#art-54-g"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 173.28249999991385,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q048",
+      "output": [
+        "politica-frete#3-rastreamento",
+        "faq#3-como-acompanho-meu-pedido",
+        "cdc#art-118",
+        "politica-troca#6-como-solicitar-a-troca-ou-a-devolucao",
+        "cdc#art-72"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 177.20770899904892,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q049",
+      "output": [
+        "politica-frete#4-atraso-na-entrega",
+        "politica-reembolso#2-forma-do-reembolso-por-desistencia",
+        "cdc#art-54-b",
+        "politica-frete#5-frete-na-desistencia-por-arrependimento",
+        "cdc#art-35"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 179.66524999974354,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q050",
+      "output": [
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "faq#7-qual-e-a-garantia-dos-eletronicos",
+        "cdc#art-50",
+        "decreto-7962#art-4",
+        "cdc#art-24"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 171.615125000244,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q051",
+      "output": [
+        "cdc#art-118",
+        "cdc#art-108",
+        "cdc#art-11",
+        "cdc#art-109",
+        "cdc#art-62"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 152.14974999980768,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q052",
+      "output": [
+        "politica-frete#politica-de-frete-e-entrega",
+        "politica-troca#introducao",
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "politica-garantia#politica-de-garantia",
+        "cdc#art-54-b"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 128.08508300076937,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q053",
+      "output": [
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "politica-reembolso#4-prazo-para-devolver-o-dinheiro",
+        "politica-troca#2-desistencia-de-compra-feita-pela-internet",
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "cdc#art-53"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 193.9481249992241,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q054",
+      "output": [
+        "politica-reembolso#3-forma-do-reembolso-nos-demais-casos",
+        "faq#5-comprei-na-loja-fisica-posso-desistir-da-compra",
+        "faq#1-posso-devolver-uma-compra-feita-pelo-site-depois-de-abrir-a-caixa",
+        "cdc#art-79",
+        "cdc#art-54-g"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 194.5624999989377,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q055",
+      "output": [
+        "politica-frete#3-rastreamento",
+        "politica-frete#4-atraso-na-entrega",
+        "politica-frete#1-prazo-de-entrega",
+        "politica-troca#1-troca-por-tamanho-cor-ou-modelo",
+        "decreto-7962#art-2"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 148.49866700023995,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q056",
+      "output": [
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "politica-frete#politica-de-frete-e-entrega",
+        "politica-garantia#politica-de-garantia",
+        "politica-reembolso#politica-de-reembolso",
+        "cdc#art-18"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 189.23708300098951,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q057",
+      "output": [
+        "politica-frete#1-prazo-de-entrega",
+        "cdc#art-49",
+        "politica-frete#3-rastreamento",
+        "cdc#art-54-b",
+        "politica-frete#2-frete-gratis"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 190.48475000090548,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q058",
+      "output": [
+        "faq#5-comprei-na-loja-fisica-posso-desistir-da-compra",
+        "politica-troca#3-compras-feitas-na-loja-fisica",
+        "cdc#art-42-a",
+        "faq#3-como-acompanho-meu-pedido",
+        "politica-garantia#5-como-acionar-a-garantia"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 177.11229099950287,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q059",
+      "output": [
+        "politica-garantia#politica-de-garantia",
+        "politica-reembolso#politica-de-reembolso",
+        "politica-garantia#1-garantia-legal-e-garantia-contratual",
+        "politica-frete#politica-de-frete-e-entrega",
+        "cdc#art-45"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 116.86520900002506,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q060",
+      "output": [
+        "cdc#art-104-c",
+        "cdc#art-43",
+        "cdc#art-104-a-p2",
+        "politica-troca#6-como-solicitar-a-troca-ou-a-devolucao",
+        "cdc#art-73"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 180.59612499928335,
+      "error": null,
+      "meta": {}
+    }
+  ]
+}

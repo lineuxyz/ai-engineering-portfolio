@@ -1,0 +1,20 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+data/olist/
+data/models/
+*.egg-info/
+.DS_Store
+.dev-keys/
+.ruff_cache/
+
+# Kept on the author's machine, not part of the public repository.
+publicacoes/
+hub/
+PROXIMOS-PASSOS.md
+docs/portfolio-plan.txt
+data/

@@ -1,0 +1,80 @@
+name: p4-evals
+
+# Unit and guardrail tests run on every PR. The agent eval runs only when the API key secret
+# is present (not on fork PRs) and fails the job if the score drops below
+# p4-case-agent/evals/baseline_scores.json. A PR that makes the score worse does not merge.
+
+on:
+  pull_request:
+    paths:
+      - "p4-case-agent/**"
+      - "packages/vh_core/**"
+      - ".github/workflows/p4-evals.yml"
+  push:
+    branches: [main]
+    paths:
+      - "p4-case-agent/**"
+      - "packages/vh_core/**"
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: unit + guardrail tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: p4-case-agent
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: pip install -e "../packages/vh_core[dev]" -e ".[dev]"
+      - name: Lint
+        run: ruff check src tests evals
+      - name: Tests (no network, no real LLM; coverage gate is 80 percent)
+        run: pytest
+      - name: Rule baseline harness check (no LLM; not a reportable result)
+        run: python evals/run_eval.py --system rules
+
+  agent-eval:
+    name: agent eval + regression gate
+    needs: tests
+    runs-on: ubuntu-latest
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    defaults:
+      run:
+        working-directory: p4-case-agent
+    steps:
+      - name: Check for the API key
+        id: key
+        working-directory: .
+        run: |
+          if [ -n "$ANTHROPIC_API_KEY" ]; then echo "present=true" >> "$GITHUB_OUTPUT"; else echo "::notice::ANTHROPIC_API_KEY not set; agent eval skipped."; fi
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.present == 'true'
+      - uses: actions/setup-python@v5
+        if: steps.key.outputs.present == 'true'
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        if: steps.key.outputs.present == 'true'
+        run: pip install -e "../packages/vh_core" -e "."
+      - name: Run the agent on the scenarios (real model)
+        if: steps.key.outputs.present == 'true'
+        run: python evals/run_eval.py --system agent
+      - name: Fail if the score dropped below baseline_scores.json
+        if: steps.key.outputs.present == 'true'
+        run: python evals/check_regression.py
+      - name: Upload raw results
+        if: always() && steps.key.outputs.present == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: p4-agent-eval-results
+          path: p4-case-agent/evals/results/

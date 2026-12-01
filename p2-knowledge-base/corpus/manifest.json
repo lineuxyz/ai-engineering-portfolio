@@ -1,0 +1,51 @@
+[
+  {
+    "doc_id": "cdc",
+    "path": "law/cdc.txt",
+    "source": "CDC (Lei 8.078/1990)",
+    "kind": "law",
+    "valid_from": "1990-09-11"
+  },
+  {
+    "doc_id": "decreto-7962",
+    "path": "law/decreto-7962.txt",
+    "source": "Decreto 7.962/2013",
+    "kind": "law",
+    "valid_from": "2013-03-15"
+  },
+  {
+    "doc_id": "politica-troca",
+    "path": "documents/politica-troca.pdf",
+    "source": "Política de Troca e Devolução",
+    "kind": "policy",
+    "valid_from": "2025-01-01"
+  },
+  {
+    "doc_id": "politica-reembolso",
+    "path": "documents/politica-reembolso.docx",
+    "source": "Política de Reembolso",
+    "kind": "policy",
+    "valid_from": "2025-01-01"
+  },
+  {
+    "doc_id": "politica-frete",
+    "path": "documents/politica-frete.html",
+    "source": "Política de Frete e Entrega",
+    "kind": "policy",
+    "valid_from": "2025-01-01"
+  },
+  {
+    "doc_id": "politica-garantia",
+    "path": "documents/politica-garantia.md",
+    "source": "Política de Garantia",
+    "kind": "policy",
+    "valid_from": "2025-01-01"
+  },
+  {
+    "doc_id": "faq",
+    "path": "documents/faq.txt",
+    "source": "Perguntas frequentes (FAQ)",
+    "kind": "faq",
+    "valid_from": "2025-01-01"
+  }
+]

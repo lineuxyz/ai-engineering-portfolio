@@ -1,0 +1,860 @@
+{
+  "label_status": "ai_drafted_unreviewed",
+  "system": "fixed/hybrid+rerank",
+  "summary": {
+    "chunking": "fixed",
+    "config": "hybrid+rerank",
+    "questions": 60,
+    "errors": 0,
+    "recall_at_5": 0.82,
+    "correct_abstention": null,
+    "false_abstention": null,
+    "citation_validity": null,
+    "conflict_flag_rate": null,
+    "cost_per_1000_usd": null,
+    "p50_ms": 100.81783300029201,
+    "p95_ms": 134.17112499973882
+  },
+  "results": [
+    {
+      "case_id": "q001",
+      "output": [
+        "politica-troca#fixed-001",
+        "politica-troca#fixed-000",
+        "faq#fixed-000",
+        "politica-frete#fixed-001",
+        "cdc#fixed-044"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 134.17112499973882,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q002",
+      "output": [
+        "politica-troca#fixed-001",
+        "decreto-7962#fixed-005",
+        "politica-reembolso#fixed-001",
+        "decreto-7962#fixed-000",
+        "decreto-7962#fixed-004"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 92.03208300004917,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q003",
+      "output": [
+        "politica-troca#fixed-001",
+        "politica-troca#fixed-000",
+        "politica-frete#fixed-001",
+        "faq#fixed-000",
+        "politica-garantia#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 91.63799999987532,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q004",
+      "output": [
+        "politica-frete#fixed-001",
+        "politica-troca#fixed-001",
+        "politica-reembolso#fixed-000",
+        "politica-troca#fixed-000",
+        "faq#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 115.9662499994738,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q005",
+      "output": [
+        "politica-troca#fixed-001",
+        "politica-reembolso#fixed-000",
+        "politica-reembolso#fixed-001",
+        "faq#fixed-000",
+        "politica-frete#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 86.30075000019133,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q006",
+      "output": [
+        "decreto-7962#fixed-005",
+        "politica-troca#fixed-001",
+        "politica-frete#fixed-001",
+        "decreto-7962#fixed-004",
+        "politica-reembolso#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.86729199985712,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q007",
+      "output": [
+        "politica-troca#fixed-002",
+        "cdc#fixed-026",
+        "politica-garantia#fixed-001",
+        "cdc#fixed-017",
+        "cdc#fixed-013"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 295.82050000044546,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q008",
+      "output": [
+        "politica-troca#fixed-002",
+        "faq#fixed-001",
+        "politica-garantia#fixed-001",
+        "politica-troca#fixed-000",
+        "politica-troca#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.66624999976193,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q009",
+      "output": [
+        "politica-frete#fixed-001",
+        "politica-troca#fixed-000",
+        "politica-troca#fixed-001",
+        "cdc#fixed-066",
+        "politica-reembolso#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 112.16724999940197,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q010",
+      "output": [
+        "politica-troca#fixed-002",
+        "faq#fixed-001",
+        "politica-garantia#fixed-001",
+        "faq#fixed-000",
+        "cdc#fixed-026"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 99.58404200006044,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q011",
+      "output": [
+        "politica-garantia#fixed-001",
+        "politica-troca#fixed-002",
+        "cdc#fixed-018",
+        "faq#fixed-001",
+        "politica-troca#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 96.90154199961398,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q012",
+      "output": [
+        "politica-garantia#fixed-001",
+        "politica-troca#fixed-001",
+        "politica-troca#fixed-000",
+        "politica-troca#fixed-002",
+        "politica-frete#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 102.97199999968143,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q013",
+      "output": [
+        "politica-garantia#fixed-001",
+        "cdc#fixed-019",
+        "faq#fixed-001",
+        "cdc#fixed-107",
+        "politica-troca#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 98.78399999979592,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q014",
+      "output": [
+        "cdc#fixed-027",
+        "cdc#fixed-026",
+        "politica-troca#fixed-002",
+        "politica-garantia#fixed-001",
+        "faq#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 94.45508399949176,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q015",
+      "output": [
+        "cdc#fixed-026",
+        "cdc#fixed-027",
+        "cdc#fixed-018",
+        "cdc#fixed-106",
+        "cdc#fixed-019"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 103.90675000053307,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q016",
+      "output": [
+        "cdc#fixed-045",
+        "cdc#fixed-025",
+        "politica-garantia#fixed-000",
+        "cdc#fixed-082",
+        "cdc#fixed-114"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 90.06687500004773,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q017",
+      "output": [
+        "cdc#fixed-045",
+        "politica-garantia#fixed-000",
+        "cdc#fixed-025",
+        "cdc#fixed-051",
+        "cdc#fixed-037"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 92.19883300011134,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q018",
+      "output": [
+        "cdc#fixed-045",
+        "cdc#fixed-082",
+        "cdc#fixed-068",
+        "cdc#fixed-057",
+        "cdc#fixed-014"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 117.19591700057208,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q019",
+      "output": [
+        "cdc#fixed-031",
+        "politica-frete#fixed-001",
+        "decreto-7962#fixed-003",
+        "cdc#fixed-057",
+        "politica-troca#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 116.21741599992674,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q020",
+      "output": [
+        "cdc#fixed-031",
+        "cdc#fixed-029",
+        "cdc#fixed-032",
+        "cdc#fixed-034",
+        "cdc#fixed-013"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 96.46458299994265,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q021",
+      "output": [
+        "cdc#fixed-029",
+        "cdc#fixed-030",
+        "decreto-7962#fixed-001",
+        "cdc#fixed-057",
+        "decreto-7962#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.39079099999071,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q022",
+      "output": [
+        "cdc#fixed-040",
+        "politica-reembolso#fixed-001",
+        "cdc#fixed-039",
+        "cdc#fixed-067",
+        "politica-reembolso#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 142.53708300020662,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q023",
+      "output": [
+        "cdc#fixed-047",
+        "cdc#fixed-046",
+        "cdc#fixed-052",
+        "cdc#fixed-040",
+        "cdc#fixed-059"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 115.1676250001401,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q024",
+      "output": [
+        "cdc#fixed-047",
+        "cdc#fixed-008",
+        "cdc#fixed-034",
+        "cdc#fixed-085",
+        "cdc#fixed-106"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 107.95679100010602,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q025",
+      "output": [
+        "cdc#fixed-035",
+        "politica-frete#fixed-002",
+        "politica-frete#fixed-001",
+        "politica-troca#fixed-000",
+        "politica-troca#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 96.92762499980745,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q026",
+      "output": [
+        "cdc#fixed-013",
+        "cdc#fixed-014",
+        "cdc#fixed-025",
+        "cdc#fixed-016",
+        "politica-troca#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 86.93283299999166,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q027",
+      "output": [
+        "cdc#fixed-027",
+        "cdc#fixed-026",
+        "cdc#fixed-080",
+        "cdc#fixed-081",
+        "cdc#fixed-078"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 98.32704199925502,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q028",
+      "output": [
+        "cdc#fixed-030",
+        "politica-troca#fixed-002",
+        "cdc#fixed-081",
+        "cdc#fixed-026",
+        "politica-garantia#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 89.99329200014472,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q029",
+      "output": [
+        "cdc#fixed-031",
+        "cdc#fixed-021",
+        "cdc#fixed-045",
+        "cdc#fixed-013",
+        "cdc#fixed-035"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 92.80666599988763,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q030",
+      "output": [
+        "cdc#fixed-022",
+        "cdc#fixed-025",
+        "cdc#fixed-018",
+        "cdc#fixed-017",
+        "cdc#fixed-039"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 140.27900000019144,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q031",
+      "output": [
+        "politica-troca#fixed-001",
+        "cdc#fixed-045",
+        "politica-reembolso#fixed-000",
+        "decreto-7962#fixed-005",
+        "cdc#fixed-064"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 92.96229100073106,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q032",
+      "output": [
+        "decreto-7962#fixed-005",
+        "decreto-7962#fixed-004",
+        "cdc#fixed-045",
+        "cdc#fixed-064",
+        "decreto-7962#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 101.89812499993423,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q033",
+      "output": [
+        "decreto-7962#fixed-004",
+        "decreto-7962#fixed-005",
+        "decreto-7962#fixed-000",
+        "cdc#fixed-045",
+        "cdc#fixed-064"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 101.76516699993954,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q034",
+      "output": [
+        "decreto-7962#fixed-005",
+        "politica-troca#fixed-001",
+        "politica-troca#fixed-002",
+        "decreto-7962#fixed-004",
+        "politica-frete#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.51741699984996,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q035",
+      "output": [
+        "decreto-7962#fixed-005",
+        "decreto-7962#fixed-004",
+        "politica-troca#fixed-001",
+        "decreto-7962#fixed-001",
+        "cdc#fixed-045"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.02362499957962,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q036",
+      "output": [
+        "politica-troca#fixed-002",
+        "cdc#fixed-026",
+        "politica-troca#fixed-001",
+        "cdc#fixed-067",
+        "faq#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.65620799954922,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q037",
+      "output": [
+        "cdc#fixed-051",
+        "faq#fixed-002",
+        "cdc#fixed-019",
+        "politica-troca#fixed-000",
+        "cdc#fixed-018"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 90.18216700042103,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q038",
+      "output": [
+        "cdc#fixed-069",
+        "cdc#fixed-068",
+        "decreto-7962#fixed-002",
+        "decreto-7962#fixed-005",
+        "decreto-7962#fixed-003"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.98179099997651,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q039",
+      "output": [
+        "decreto-7962#fixed-002",
+        "decreto-7962#fixed-005",
+        "decreto-7962#fixed-000",
+        "decreto-7962#fixed-006",
+        "decreto-7962#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 96.30875000038941,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q040",
+      "output": [
+        "politica-troca#fixed-000",
+        "faq#fixed-001",
+        "faq#fixed-000",
+        "politica-troca#fixed-002",
+        "cdc#fixed-020"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 97.19779199986078,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q041",
+      "output": [
+        "politica-troca#fixed-000",
+        "politica-frete#fixed-001",
+        "faq#fixed-002",
+        "politica-troca#fixed-001",
+        "politica-frete#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 95.67087499999616,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q042",
+      "output": [
+        "politica-troca#fixed-002",
+        "politica-troca#fixed-001",
+        "cdc#fixed-020",
+        "politica-troca#fixed-000",
+        "faq#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 98.36662499947124,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q043",
+      "output": [
+        "politica-troca#fixed-002",
+        "politica-frete#fixed-001",
+        "politica-reembolso#fixed-001",
+        "cdc#fixed-038",
+        "politica-troca#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 92.22099999988131,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q044",
+      "output": [
+        "faq#fixed-001",
+        "politica-reembolso#fixed-001",
+        "faq#fixed-000",
+        "cdc#fixed-057",
+        "cdc#fixed-067"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.76720799963368,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q045",
+      "output": [
+        "politica-reembolso#fixed-001",
+        "politica-troca#fixed-001",
+        "politica-reembolso#fixed-000",
+        "politica-troca#fixed-002",
+        "decreto-7962#fixed-004"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.16741700030252,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q046",
+      "output": [
+        "cdc#fixed-040",
+        "politica-reembolso#fixed-001",
+        "politica-reembolso#fixed-000",
+        "cdc#fixed-018",
+        "cdc#fixed-039"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 91.41004199955205,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q047",
+      "output": [
+        "faq#fixed-002",
+        "politica-frete#fixed-000",
+        "politica-frete#fixed-001",
+        "cdc#fixed-038",
+        "politica-frete#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 100.81783300029201,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q048",
+      "output": [
+        "politica-frete#fixed-000",
+        "faq#fixed-000",
+        "cdc#fixed-082",
+        "cdc#fixed-041",
+        "cdc#fixed-057"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 113.63587499999994,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q049",
+      "output": [
+        "politica-frete#fixed-001",
+        "cdc#fixed-057",
+        "politica-reembolso#fixed-000",
+        "cdc#fixed-065",
+        "cdc#fixed-026"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 113.27370900016831,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q050",
+      "output": [
+        "politica-garantia#fixed-000",
+        "faq#fixed-001",
+        "decreto-7962#fixed-002",
+        "cdc#fixed-045",
+        "decreto-7962#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 89.28583299984894,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q051",
+      "output": [
+        "cdc#fixed-026",
+        "cdc#fixed-119",
+        "cdc#fixed-041",
+        "cdc#fixed-111",
+        "cdc#fixed-002"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 95.08891599944036,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q052",
+      "output": [
+        "politica-frete#fixed-000",
+        "politica-troca#fixed-000",
+        "politica-garantia#fixed-000",
+        "politica-reembolso#fixed-000",
+        "faq#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 75.87587499983783,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q053",
+      "output": [
+        "politica-reembolso#fixed-001",
+        "politica-troca#fixed-001",
+        "cdc#fixed-038",
+        "cdc#fixed-057",
+        "cdc#fixed-016"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 105.84187499989639,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q054",
+      "output": [
+        "faq#fixed-001",
+        "politica-frete#fixed-002",
+        "politica-troca#fixed-001",
+        "politica-reembolso#fixed-001",
+        "politica-frete#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.98849999971571,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q055",
+      "output": [
+        "politica-frete#fixed-000",
+        "cdc#fixed-068",
+        "politica-frete#fixed-002",
+        "politica-frete#fixed-001",
+        "politica-troca#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 84.72849999998289,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q056",
+      "output": [
+        "politica-garantia#fixed-000",
+        "politica-troca#fixed-000",
+        "politica-reembolso#fixed-000",
+        "politica-frete#fixed-000",
+        "faq#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 109.00879200016789,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q057",
+      "output": [
+        "cdc#fixed-045",
+        "politica-frete#fixed-000",
+        "cdc#fixed-057",
+        "cdc#fixed-026",
+        "politica-troca#fixed-001"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 106.96683400055917,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q058",
+      "output": [
+        "faq#fixed-001",
+        "politica-garantia#fixed-002",
+        "politica-troca#fixed-001",
+        "politica-reembolso#fixed-001",
+        "cdc#fixed-040"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 112.4658750004528,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q059",
+      "output": [
+        "politica-garantia#fixed-000",
+        "politica-frete#fixed-000",
+        "politica-reembolso#fixed-000",
+        "politica-troca#fixed-000",
+        "faq#fixed-000"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 71.15016599982482,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "q060",
+      "output": [
+        "cdc#fixed-041",
+        "cdc#fixed-110",
+        "politica-troca#fixed-002",
+        "cdc#fixed-028",
+        "cdc#fixed-105"
+      ],
+      "cost_usd": 0.0,
+      "latency_ms": 94.52170799977466,
+      "error": null,
+      "meta": {}
+    }
+  ]
+}

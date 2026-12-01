@@ -1,0 +1,124 @@
+# One command for the whole engagement:  docker compose up --build
+# Local development only: the database password and the dev JWKS below are not for production.
+name: varejo-horizonte
+
+x-common-env: &common-env
+  VH_DATABASE_URL: postgresql://vh:vh@db:5432/varejo_horizonte
+  ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+  VH_LLM_MODEL_SMALL: ${VH_LLM_MODEL_SMALL:-claude-haiku-5-5}
+  VH_LLM_MODEL_LARGE: ${VH_LLM_MODEL_LARGE:-claude-opus-5-5}
+  VH_LANGFUSE_HOST: ${VH_LANGFUSE_HOST:-}
+  VH_LANGFUSE_PUBLIC_KEY: ${VH_LANGFUSE_PUBLIC_KEY:-}
+  VH_LANGFUSE_SECRET_KEY: ${VH_LANGFUSE_SECRET_KEY:-}
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: vh
+      POSTGRES_PASSWORD: vh
+      POSTGRES_DB: varejo_horizonte
+    ports: ["5432:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vh -d varejo_horizonte"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  # Applies every migration, then loads data. Default: the SYNTHETIC fixtures.
+  # Real data: put the Olist CSVs in ./data/olist and set VH_SETUP_SOURCE="--data-dir /data/olist".
+  setup:
+    build: { context: ., dockerfile: p1-triage/Dockerfile }
+    image: vh-p1-triage
+    depends_on: { db: { condition: service_healthy } }
+    environment: *common-env
+    volumes:
+      - ./data:/data:ro
+      - ./p1-triage/migrations:/migrations/p1:ro
+      - ./p2-knowledge-base/migrations:/migrations/p2:ro
+      - ./p4-case-agent/migrations:/migrations/p4:ro
+    command:
+      - sh
+      - -c
+      - >
+        python -m vh_core.setup_db ${VH_SETUP_SOURCE:---fixtures}
+        --migrations /migrations/p1 --migrations /migrations/p2 --migrations /migrations/p4
+    restart: "no"
+
+  p1-triage:
+    build: { context: ., dockerfile: p1-triage/Dockerfile, args: { EXTRAS: "[dashboard]" } }
+    image: vh-p1-triage-dashboard
+    depends_on: { setup: { condition: service_completed_successfully } }
+    environment: *common-env
+    ports: ["8001:8001"]
+
+  p1-dashboard:
+    image: vh-p1-triage-dashboard
+    depends_on: [p1-triage]
+    environment: *common-env
+    ports: ["8501:8501"]
+    command: ["streamlit", "run", "src/vh_triage/dashboard.py", "--server.port", "8501", "--server.address", "0.0.0.0"]
+
+  # Heavy image: installs torch for the local embedding model and the reranker.
+  p2-kb:
+    build: { context: ., dockerfile: p2-knowledge-base/Dockerfile }
+    image: vh-p2-kb
+    depends_on: { setup: { condition: service_completed_successfully } }
+    environment:
+      <<: *common-env
+      VH_KB_RETRIEVAL: ${VH_KB_RETRIEVAL:-hybrid+rerank}
+    ports: ["8002:8002"]
+    volumes: ["models:/home/app/.cache"]
+
+  # DEV ONLY: serves the public half of the local key pair made by `make dev-keys`.
+  # In production VH_MCP_JWKS_URL points at the managed OAuth provider instead.
+  dev-jwks:
+    image: python:3.13-slim
+    command: ["python", "-m", "http.server", "9000", "--directory", "/keys"]
+    volumes: ["./p3-mcp-server/.dev-keys:/keys:ro"]
+
+  p3-mcp:
+    build: { context: ., dockerfile: p3-mcp-server/Dockerfile }
+    image: vh-p3-mcp
+    depends_on:
+      setup: { condition: service_completed_successfully }
+      dev-jwks: { condition: service_started }
+    environment:
+      VH_MCP_DATABASE_URL: postgresql://vh:vh@db:5432/varejo_horizonte
+      VH_MCP_ISSUER: ${VH_MCP_ISSUER:-https://dev-issuer.invalid}
+      VH_MCP_AUDIENCE: ${VH_MCP_AUDIENCE:-http://localhost:8003/mcp}
+      VH_MCP_JWKS_URL: ${VH_MCP_JWKS_URL:-http://dev-jwks:9000/jwks.json}
+      VH_MCP_RESOURCE_URL: ${VH_MCP_RESOURCE_URL:-http://localhost:8003/mcp}
+      VH_MCP_KB_URL: http://p2-kb:8002
+      # One source of truth for policy text: the P2 corpus sources.
+      VH_MCP_POLICY_DIR: /policies
+    volumes: ["./p2-knowledge-base/corpus/sources:/policies:ro"]
+    ports: ["8003:8003"]
+
+  p4-agent:
+    build: { context: ., dockerfile: p4-case-agent/Dockerfile }
+    image: vh-p4-agent
+    depends_on:
+      setup: { condition: service_completed_successfully }
+      p3-mcp: { condition: service_started }
+    environment:
+      <<: *common-env
+      VH_MCP_URL: http://p3-mcp:8003/mcp
+      VH_AGENT_OPERATOR_TOKEN: ${VH_AGENT_OPERATOR_TOKEN:-}
+      VH_AGENT_MCP_TOKEN: ${VH_AGENT_MCP_TOKEN:-}
+      VH_AGENT_APPROVAL_THRESHOLD_BRL: ${VH_AGENT_APPROVAL_THRESHOLD_BRL:-200.00}
+    ports: ["8004:8004"]
+
+  p4-panel:
+    image: vh-p4-agent
+    depends_on: [p4-agent]
+    environment:
+      <<: *common-env
+      VH_AGENT_OPERATOR_TOKEN: ${VH_AGENT_OPERATOR_TOKEN:-}
+    ports: ["8504:8504"]
+    command: ["streamlit", "run", "src/vh_agent/panel/app.py", "--server.port", "8504", "--server.address", "0.0.0.0"]
+
+volumes:
+  pgdata:
+  models:

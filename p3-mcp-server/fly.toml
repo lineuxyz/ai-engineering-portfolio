@@ -1,0 +1,39 @@
+# Fly.io config for ONE container. NOT deployed: no Fly account, no OAuth provider and no
+# database were configured when this was written.
+#
+#   fly launch --no-deploy --copy-config --config p3-mcp-server/fly.toml   # from the workspace root
+#   fly secrets set VH_MCP_ISSUER=... VH_MCP_AUDIENCE=https://<app>.fly.dev/mcp \
+#       VH_MCP_JWKS_URL=https://<provider>/.well-known/jwks.json \
+#       VH_MCP_DATABASE_URL=postgres://... VH_MCP_KB_URL=https://<p2-host>
+#   fly deploy --config p3-mcp-server/fly.toml --dockerfile p3-mcp-server/Dockerfile .
+#
+# Keep exactly one machine: the rate limiter keeps its buckets in memory (see README limits).
+
+app = "varejo-horizonte-mcp"
+primary_region = "gru"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  VH_MCP_STORAGE = "postgres"
+  # Must equal the public URL of the /mcp endpoint; it is advertised in the OAuth metadata.
+  VH_MCP_RESOURCE_URL = "https://varejo-horizonte-mcp.fly.dev/mcp"
+
+[http_service]
+  internal_port = 8003
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+
+  [[http_service.checks]]
+    method = "GET"
+    path = "/healthz"
+    interval = "30s"
+    timeout = "5s"
+    grace_period = "10s"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

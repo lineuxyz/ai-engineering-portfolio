@@ -1,0 +1,6 @@
+{
+  "status": "ai_drafted_pending_human_review",
+  "drafted_by": "AI assistant (Claude), from the project brief",
+  "reviewed_by": null,
+  "note": "Flip status to 'human_reviewed' only after a person has checked every row of scenarios.jsonl. Until then no eval number is reportable."
+}

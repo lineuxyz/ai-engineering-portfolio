@@ -1,0 +1,11 @@
+# BuildKit reads this file for `-f p1-triage/Dockerfile`; keeps local venvs and caches out of the image.
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.ruff_cache
+**/.coverage
+**/*.egg-info
+.git
+.env
+data

@@ -1,0 +1,3872 @@
+{
+  "system": "zero-shot-small",
+  "summary": {
+    "system": "zero-shot-small",
+    "model": "claude-haiku-5-5",
+    "n": 200,
+    "errors": 0,
+    "run_at": "2026-12-01T16:10:05+00:00",
+    "reason_f1": {
+      "late_delivery": 0.7384615384615384,
+      "not_received": 0.7951807228915663,
+      "wrong_or_defective": 0.8947368421052632,
+      "billing": 0.4285714285714285,
+      "other": 0.5217391304347827
+    },
+    "macro_f1": 0.6757379324929158,
+    "reason_accuracy": 0.765,
+    "urgency_accuracy": 0.85,
+    "desired_outcome_accuracy": 0.885,
+    "product_accuracy": 0.96,
+    "cost_per_1000_usd": 0.265675,
+    "latency_p50_ms": 2498.084374999962,
+    "latency_p95_ms": 5782.062958000097,
+    "human_review_rate": 0.02,
+    "confusion_matrix": {
+      "late_delivery": {
+        "late_delivery": 24,
+        "not_received": 1,
+        "wrong_or_defective": 0,
+        "billing": 0,
+        "other": 3,
+        "none": 0
+      },
+      "not_received": {
+        "late_delivery": 11,
+        "not_received": 66,
+        "wrong_or_defective": 4,
+        "billing": 1,
+        "other": 4,
+        "none": 3
+      },
+      "wrong_or_defective": {
+        "late_delivery": 2,
+        "not_received": 0,
+        "wrong_or_defective": 51,
+        "billing": 1,
+        "other": 0,
+        "none": 1
+      },
+      "billing": {
+        "late_delivery": 0,
+        "not_received": 9,
+        "wrong_or_defective": 3,
+        "billing": 6,
+        "other": 2,
+        "none": 0
+      },
+      "other": {
+        "late_delivery": 0,
+        "not_received": 1,
+        "wrong_or_defective": 1,
+        "billing": 0,
+        "other": 6,
+        "none": 0
+      }
+    },
+    "label_status": "ai_drafted_unreviewed",
+    "prompt_version": "v1-original (repeat run, mislabelled v2 at first)"
+  },
+  "results": [
+    {
+      "case_id": "4aa626e0bb885f7c6f0b591897f31a40:a5477627582780f6c347026e9c8ae0eb",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou dois produtos, recebeu apenas um e foi cobrado pelos dois. Não informa o que deseja, mas o problema de cobrança precisa de resolução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002878,
+      "latency_ms": 2967.2388749986567,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b02ae085148e5e1eb6b11142ea9c653c:ec63f4c635c0636e67e6d9a51e923bff",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama da demora na entrega do pedido, sem informar prazo prometido nem o que deseja como solução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00016219999999999999,
+      "latency_ms": 1542.4573339987546,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2b76a807f1a34d80148fa3c5bc4ca71c:1e2b316a698bd9c867c536b99355d37d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto; não informa o pedido nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001644,
+      "latency_ms": 1525.819374999628,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fcbb923cd7b45cbf7707f8669e88e559:64c04b1fbf1d65307ee77fa046ea3b7a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente pagou entrega em domicílio, mas precisou retirar o produto em uma agência dos Correios. Sente-se lesada. Não diz o que deseja; elogiou o produto pelo preço.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003079,
+      "latency_ms": 7342.337416999726,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "3a3c8a7cefc90bf9b10ac53451f4549e:eef26c46e9fd031a373c429edc171b59",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "exchange",
+        "product": "placa de lavadora",
+        "summary": "Cliente comprou duas placas de lavadora diferentes, mas recebeu duas iguais (BWG/C10A) e precisa urgentemente da placa BWL09 que faltou.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002633,
+      "latency_ms": 2315.3788749987143,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "933226f0f4c9a342cb1c565c100a3713:aa1ae480ffdf6aefc191b45ebd4fdedb",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente aguarda o estorno do valor pago e quer receber o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002025,
+      "latency_ms": 1906.415041999935,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0282bede3912e571c5730fe145935b1d:14130f70a2038f80f97d9fcc6e590ba8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega demorou muito para chegar; não informa produto nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002327,
+      "latency_ms": 2161.633042000176,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "459d0b27d6be17f93c37a5694b5e58a2:1982a20c2a9d116da964e488d59eebe7",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto não chegou dentro do prazo informado; não diz se deseja reembolso, troca ou apenas informação sobre a entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003099,
+      "latency_ms": 2881.9379579999804,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "252221d5b7d674dd0a07dfc0b2eba75e:815c1f60c4896764d6d70b7fea63863b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente pergunta onde está seu produto (\"Cadê meu produto\"), indicando que não recebeu a entrega. Quer saber o status do pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00025,
+      "latency_ms": 2486.824666000757,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f9e24b292db472d101af0508ac4c019d:ed657707e074ec97427d985ed5c4d21f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "cadeira",
+        "summary": "Cliente informa que o produto veio faltando uma cadeira (item incompleto). Não especifica se deseja reposição, troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002217,
+      "latency_ms": 2083.8614999993297,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6a91e35dd43fa13587108e698937cef8:bfd31c6f76ff82a41e7beb05565aec4d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "high",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente tentou cancelar o pedido inúmeras vezes sem sucesso e não tem confirmação do cancelamento; aguarda a fatura do mês seguinte. Quer saber se o pedido foi realmente cancelado.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0004236,
+      "latency_ms": 8514.714000000822,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c27e122fd5da1aa3c9b9f801dcd68ece:7b072cb297a1526bf0dcd28d61c6004d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama de atrasos sucessivos na entrega, falta de informações sobre o pedido e ausência de desculpas da loja; não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00027969999999999997,
+      "latency_ms": 2791.898624998794,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f0f4e887d46e6a89cb53632803a08ec5:8e4090f70c05cc129247bc0edc095dbd",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente não recebeu o produto, foi notificado por email de que o pedido foi cancelado e quer o reembolso do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002262,
+      "latency_ms": 1972.1167089992377,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "e9a5328d33df022b452070c4a4c9f5e8:8407285337c080fb6f204a76ed3a5c83",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente aguarda o produto previsto para a próxima semana e ameaça buscar seus direitos caso não chegue; pede uma solução, sem especificar qual.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00035830000000000004,
+      "latency_ms": 3372.457499999655,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b1fd5bb8d85b5a49f90a0097b3029cd7:3eb08a4c95b522bed075ec059ad858ab",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu produto na cor errada e não informa se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001612,
+      "latency_ms": 1545.3352919994359,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1e3d363f6230144720762e586ab4703a:119d388c6a2ceb03620dcd86c45f65a5",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente cancelou o pedido por demora na emissão da nota fiscal e aguarda o estorno do pagamento, que ainda não foi feito. Quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003661,
+      "latency_ms": 3299.3528749993857,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "cef1ee03ded4d6272894a2eead6e1328:2e7a8482f6fb09756ca50c10d7bfc047",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama de entrega com 1 mês de atraso e diz que é a última compra que faz; não informa produto nem o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001673,
+      "latency_ms": 1604.8254170000291,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ad04c464738a477312422d0f3af40ddb:bf3b217e5505e5e9d746120dbb93b562",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Pedido não chegou no prazo, cliente segue aguardando a entrega e não recebeu nenhuma explicação; quer receber o pedido e um retorno da loja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003518,
+      "latency_ms": 3300.4914580014884,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6280ca6a9e8c3a56b668ec8c5396caaf:534a0fbe91a806a1dc6bf09b497e3d6f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o pedido passou do prazo de entrega previsto; não diz se já chegou nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002521,
+      "latency_ms": 2436.189583000669,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "73c1bbdd87169a7b2e8ac5961be57167:e829c605e0e109a6278b426f320a9bbd",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata funcionamento incompleto de produto novo, que não funciona regularmente, e informa que fez o cancelamento. Não diz qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00030510000000000004,
+      "latency_ms": 2922.282791001635,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8f7ccbf41892b4e44aa40361a5cb4350:31a1a43e09fe1f26cdcb077099cadf82",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "high",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente pagou com cartão de crédito, o produto não chegou mas a compra foi cobrada; aguarda reembolso e ameaça tomar outras medidas citando direitos do consumidor.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00032310000000000005,
+      "latency_ms": 2884.5936249999795,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b4428633e40efabf6d7406611c4e3664:ffc5d47e40567b5f153d5cd17138eb89",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente diz que nunca demorou tanto a receber uma compra da Lannister e quer saber o motivo do atraso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00025810000000000004,
+      "latency_ms": 2421.898667000278,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1a50a85e138fe3da99075e29dd71c656:725d5b45e6010a8d3da5106833e22bd0",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma não ter recebido o produto comprado até o momento e pede que a Americana resolva o problema o mais breve possível.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00023060000000000002,
+      "latency_ms": 2256.2952499993116,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "628dcd8931f34ebd62ab443f471cbd52:eb3c78fe8b35f52d4369d69d383fc212",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que, durante todo o prazo, a nota fiscal não foi emitida. Não informa o que deseja; pede verificação e regularização da emissão.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00029160000000000004,
+      "latency_ms": 2835.2215830000205,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "992119ef0f9cf599af33796269feb344:2b9028857f54fa9bbb2a049cd5948d15",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "DVDs",
+        "summary": "Caixa chegou amassada, parecendo usada; um dos DVDs veio com a borda da caixa quebrada, os outros lacrados. Cliente não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002934,
+      "latency_ms": 2413.0680829985067,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "be1334d7ac405616d49b2f421bfea33c:9e99d6f656fcb2d4a76e9455959cf62f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente não recebeu o produto e pede a entrega do item ou o estorno do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00030680000000000003,
+      "latency_ms": 3017.0869169996877,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8785258463b2027ec299758836a9a856:bc54c3719175670ad9effca0e152ec38",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente diz que o produto demorou demais para chegar e veio com defeito, e não consegue falar diretamente com a loja ou o fabricante. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000267,
+      "latency_ms": 2318.2725829992705,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "5bb860eb74b844cd5856af33029e13d8:c8cb7b0f298cd146d61e1ce533494bca",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Primeira compra na Stark; prazo de entrega informado foi de 17 dias e o pedido não chegou até 02/05. Cliente também reclama que o site é de difícil navegação. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00034,
+      "latency_ms": 3294.1005829998176,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "359b9c2850bec6e6ec5a0a24bd7b0209:93ec3e2c9a4beee38c28973d307093e1",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "cadeira",
+        "summary": "Cliente informa que a cadeira chegou sem a flange, peça que considera a mais importante. Não informa se deseja reposição da peça, troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002523,
+      "latency_ms": 2212.0133330008684,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7be1c3b85fefca4735e0d5a334da8293:d24b90d375b1415ca40e5b531d04a6bf",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto chegou com defeito, foi enviado para garantia e o produto de garantia também veio com defeito. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00023280000000000002,
+      "latency_ms": 2042.725708000944,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ca13795db8e305829cb406ef608d87f9:013e9c654a339d80b53513da3c1ea437",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente foi avisado que o produto está sem estoque, o pedido foi cancelado e ele aguarda o estorno do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002875,
+      "latency_ms": 2557.2450409999874,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "cd8dfc7afa6c23ddf6e96a6fd17e8ea1:ce74c5a481b64dd9d76c6c766d5dc72b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o prazo de entrega prometido já passou e a mercadoria ainda não chegou; não informa o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003815,
+      "latency_ms": 3593.8097079997533,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4826ebab1e7f7b7948d9c2ff1b0bfa86:9f7b176cfbef1c9773aa351fa964e124",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou 2 unidades e recebeu apenas 1; aguarda contato da empresa para resolver a situação. Não informa o resultado desejado.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00038219999999999997,
+      "latency_ms": 3380.230875000052,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "22af931682839c5854bbf95bec232c9f:7feb0201e5b3afef04792d32b483cc17",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente entrou em contato com a Lannister e aguarda resposta rápida sobre a previsão de chegada do produto, pois o pedido ainda não foi entregue.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00036760000000000004,
+      "latency_ms": 3535.530082999685,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2c4da40825adfc1c32a6b9170c1c66a1:9f8177425941a76fb6aece9cb6d05660",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Chegou faltando maleta plástica, punho auxiliar e limitador de profundidade, sem proteção e com caixa amassada; cliente registrou reclamação no site ontem e pergunta se foi recebida.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003712,
+      "latency_ms": 7296.450083998934,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d50314c9bb245c517884983bbb1d667a:c31af7b37cf89bd6d945fcc664937338",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": "cartucho",
+        "summary": "Cliente comprou um produto mas recebeu outro, devolveu o cartucho e a empresa já recebeu a devolução; quer saber quando será feito o estorno no cartão de crédito.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000357,
+      "latency_ms": 3221.4323749994946,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fbd9cc5a7770c84243e9701ac9ac2309:75f1f96566e2fbecc5fe22dd4f16f8e8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega está demorando muito; não informa o produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002875,
+      "latency_ms": 2616.183792000811,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b4643bfbb8051487da92b280640ca2ba:5f2f36a9d5be0e9e97a5b412f4519ba6",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o produto ainda não chegou e está em trânsito; espera que a entrega ocorra logo. Não pede reembolso nem troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002843,
+      "latency_ms": 2724.481833000027,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6b47a3257da75745f1a3e5c468e573f8:02d0cd05f04ab2e3c1acc473b0abc865",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Pedido atrasado, sem previsão de chegada. Cliente não consegue rastrear a entrega; o sistema só informa dificuldades sem detalhes. Quer saber a situação do envio.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00033039999999999995,
+      "latency_ms": 3302.9540840016125,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a85e07c6d948cbe72442e8b523a6b6a4:c11c997259391d3bd0a950a34e7e5222",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente recebeu produto danificado e a loja não aceita devolução; ameaça reclamar no Reclame Aqui e depois no Procon se não houver solução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003058,
+      "latency_ms": 2876.834541999415,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "9f17dd2ecd203767ee8396940cbd6ebc:d329bd974553f5e57a2f672cc82dab69",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente aguarda o estorno de uma compra há muito tempo e quer saber o motivo da demora para a devolução do valor.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00027,
+      "latency_ms": 2643.95875000082,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d4a164f73cbb0da8e686645eb512718e:8e65fdbf220572dfd3430631b5d89947",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou 2 itens, mas só 1 chegou, e está pagando pelos 2. Quer o item faltante entregue ou a cobrança ajustada; pedido não especifica.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002785,
+      "latency_ms": 2688.203125000655,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4e5012ac1694f6989a56164c2a1674d7:0350fc2d00f48ad8a74efdf4d2fd4bdc",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente desapontado: pagou 2 parcelas ao Stark e não recebeu o produto. Não informa se deseja reembolso, troca ou informação sobre o pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002461,
+      "latency_ms": 2255.0726659992506,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "41d1f817a158fe835109e49823d07868:794fe563dd7bc49998f96c29d3e5152a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "combo de 2 produtos",
+        "summary": "Cliente afirma que o anúncio era de combo com 2 produtos, mas recebeu apenas um; não informa se deseja reenvio, troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00017869999999999998,
+      "latency_ms": 1779.152459001125,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d9c54ab6bc0434f9b0a1010d38b48f71:19421ea168a928851f0b465bfbcea60d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": "cadeiras (2 unidades)",
+        "summary": "Cliente comprou 2 cadeiras: uma veio faltando peças e a outra quebrou o suporte das rodinhas de plástico, quase causando queda. Risco de segurança; não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00030930000000000004,
+      "latency_ms": 2581.6892910006572,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7dd64cc31c6306e01a850757227cb7ab:ed5c9b0b7aad77a4b3c8135892ac52c1",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou com prazo de 30 dias; no dia da entrega o status ficou 'não disponível', sem faturamento nem transporte. Não diz qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00024890000000000003,
+      "latency_ms": 2356.1415410003974,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d314664021ae76ad5cd79e7924b9f46c:8deef23d1fd8c6c5f9f3d449baec0648",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou 4 itens, mas chegou apenas 1; a nota fiscal lista os 4. Reclama da demora na resolução e não informa o desejo (entrega dos faltantes ou reembolso).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003518,
+      "latency_ms": 3603.870000000825,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "5cdb727553ffc1ea4a64c153e11f3167:10605be2fc9784c0fd19b78f8b1924c0",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o pedido ainda não chegou e que não foi avisada sobre o atraso na entrega. Não diz qual resultado deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00021669999999999998,
+      "latency_ms": 2020.9408339997026,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f920787fac302d4223ed6c9ad5ba433f:0ac4a31679b7cc92b7f6cb3684f55e2c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": "cortina",
+        "summary": "Cliente achou a cortina muito fina e transparente; esperava 4 partes mas veio tudo junto. Não recomenda nem compraria novamente. Não pede reembolso nem troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003469,
+      "latency_ms": 3176.1981250001554,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6ec426df90098ed69f5eaf251cc47432:8c81e36bea73764b1c079c3920f6879f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto está com defeito, sem identificar o item nem informar se deseja troca, reembolso ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00024180000000000002,
+      "latency_ms": 2297.107166999922,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6dbfe359f8c1a54383f49856a89df4e2:1030193a05167a7f359eac22342727c7",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "lonas para esteiras LX 150 da MOVEMENT",
+        "summary": "Cliente comprou 2 lonas para esteira LX 150 (MOVEMENT), cobradas no cartão, mas só 1 chegou. Tem a nota fiscal e se oferece para enviá-la. Não diz se quer reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002993,
+      "latency_ms": 2841.5182919998188,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "22c26a742e35daec20c2aa99f95cb8e6:657d6c967a9b233cc5213fdc0434d8b2",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente afirma que não enviaram a Nota Fiscal do pedido e que a entrega atrasou um pouco; deseja receber a NF e esclarecimento sobre o atraso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003363,
+      "latency_ms": 3285.1196250012435,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "67b8b2fc3ed6e2d4019dfb010d79c977:119da8fe76c893e189ee759f82bbc8d6",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o pedido não foi entregue; não especifica produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002105,
+      "latency_ms": 1949.070999999094,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "25eddf8dc03be2e15aec8ac8a32f1923:df537c849af44beef86a7ef7de12126a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": "capa",
+        "summary": "Cliente diz que a capa não encaixa direito e não consegue fazer a troca; quer exchange do produto.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002532,
+      "latency_ms": 2414.961250000488,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b2afc68cb2d3f8cbf7bf956f76c0855c:80fcac926630a1f8dac09acd966434ed",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto chegou com defeito e não atende à sua necessidade de uso, mostrando-se totalmente insatisfeito com a compra. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002376,
+      "latency_ms": 2141.876625000805,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "241b9b8a609d69b2c1bd63f978b22270:14904245b311483b6886be3c2e717e76",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente comprou há mais de 30 dias, não recebeu o produto, já pagou a fatura e pede retorno e posicionamento da loja sobre a entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000257,
+      "latency_ms": 2408.769083998777,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "232304636e1b95294e17973ed058454f:5ddbd5a10844f5d88892b9a051ef648d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que o pedido demorou muito; não informa produto nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00027,
+      "latency_ms": 2562.1435419998306,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a9aa8b50985d231f6b4acf8345019a33:1cb38ae65fed9fa76684ac28035d4350",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente pediu entrega para uma data de aniversário, que já passou, e o pedido ainda não chegou; o prazo prometido não foi cumprido. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003675,
+      "latency_ms": 3367.797625000094,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "bb82672053070db6888c633a8f5a585d:ff0286485ce9c3f1d6ed22a4c7402060",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou 4 itens; chegaram 3 em envios separados e 1 ainda não foi entregue. Pede uma solução, sem especificar se quer reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002598,
+      "latency_ms": 2370.166667000376,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "17650e809317d4be78482a4a1c3822c6:bbcde37a6b3008557c47e31e37523380",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o pedido chegou com produto errado (outro item diferente do comprado). Não diz se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001692,
+      "latency_ms": 1824.3356670009234,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "13d42b4e282c863da04b3d256e85fbea:83cbab9daaf549182de4705ab0ca54ed",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente recebeu produto errado, fez o estorno há um mês e ainda não recebeu o dinheiro de volta; quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00037160000000000003,
+      "latency_ms": 3260.7646659998863,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2cea14e4b82602663d67f4746774cab7:1ea11b975aea60ca92fa0559184d3d34",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": null,
+        "summary": "Loja vendeu produto sem estoque e demorou mais de 30 dias para contatar a cliente sobre troca por item disponível; cliente quer a troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0004235,
+      "latency_ms": 3854.9009170001227,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "efdab5aaa51c6ba75ff4bd77f0b33704:9e7147a6ff3d5299da2672e1c64c9c49",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que ainda não recebeu o produto e que a entrega está fora do prazo; não diz qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002414,
+      "latency_ms": 2207.944582998607,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fb273933480c85e5897cea81904ce534:3195c228f36c525c75f392549eff247f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o produto não foi entregue; não especifica o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00021360000000000001,
+      "latency_ms": 1879.7488750005868,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a13cd550dd016412ac1318e1990882ab:5a559395babb637d7999a5716873d882",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": "Revoflex",
+        "summary": "Cliente recebeu o Revoflex quebrado e faltando pedaços no dia anterior e quer saber como fazer a troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00017230000000000001,
+      "latency_ms": 1740.5177089985955,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "e295fc88e9fe55d571d5de94efc2331e:8a98b899923f5a4f37a74af5c8b1d774",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "Suporte de Parede Para Sua Bicicleta Atrio",
+        "summary": "Cliente comprou 2 suportes, recebeu apenas 1 (Transbike Aro 29) e foi cobrado pelos dois. O Suporte de Parede Atrio não chegou.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002681,
+      "latency_ms": 2414.488459000495,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "67f53b9905e26c85827dbc5671d81828:f260202afb4d01dbf827a9fd801fe658",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou com quase 2 meses de antecedência e recebeu após cerca de 3 meses; diz que a data prometida não condiz com a entrega real e lamenta. Não pede resolução específica.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003134,
+      "latency_ms": 2834.005792001335,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6e97423635790db1bf4d3f2311d0ec59:d3aa5667ad65af7fa58a5481d0aff07a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que ainda não recebeu o produto comprado; não diz o que deseja. Verificar status da entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002482,
+      "latency_ms": 2395.174458000838,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2830cebc81269505af5db71b568b05b2:071deb193a4682621c819936d21ae127",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "Capa Case com película",
+        "summary": "Cliente afirma que o pedido veio incompleto: faltou a capa Case com película e foi entregue apenas o cartão de memória. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001775,
+      "latency_ms": 1683.95212500036,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ca393bd93f46fd410986bf891263a1f1:35f34f644e23f2201ccc411a2cbbebce",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu produto sem cabo USB e fonte, com caixa interna danificada e suspeita de não ser original; aguarda solução, sem dizer se quer reembolso ou troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002828,
+      "latency_ms": 2541.3844590002554,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a768a3ba8b71b68923a3c7104fe979c7:3b73b197eb4c6d3e501a291eb024fa1c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente recebeu produto na cor errada após 18 dias úteis, solicitou devolução e aguarda o processamento do estorno.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0004,
+      "latency_ms": 3621.076499999617,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ceebb36daa7e066b3fb4c9f15a3a9506:131c6bd0b11c3fc93c3c8dbe45f317e6",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "human_review",
+        "reason": null,
+        "urgency": null,
+        "desired_outcome": null,
+        "product": null,
+        "summary": null,
+        "attempts": 2,
+        "failure": "invalid output after 2 attempts",
+        "raw_output": "Model claude-haiku-5-5 returned structured output that could not be parsed."
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 8004.653875001168,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c92b0f021ec1e5bb5d894195ab8ed1ce:2d070e3a721ccc7ea881f090802680ea",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "caixa transporte",
+        "summary": "Cliente informa que a caixa transporte não foi entregue e que o pedido aparece como baixado; deseja solução, mas não especificou se quer reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001764,
+      "latency_ms": 1680.5267090003326,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0cbb6c4a0dd218723fa235bf6941308c:f8631b34c3dfdad3833c611007f62455",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente diz que o tamanho do produto é pequeno e que o anúncio não destaca as dimensões; reclama da falta de informação e não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002595,
+      "latency_ms": 2392.4494170005346,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ea8094a35dd48edc1b7d72628f864774:3faaec4beaa1aa546c251ae06e326b73",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou um produto na cor preta e recebeu na cor verde. Não informou se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00021660000000000003,
+      "latency_ms": 1959.7718750010245,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4a746391af112fb32935992ad3d0e913:19530a2973e25dffb52a39210f27ebb0",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "cortador de unha",
+        "summary": "Cliente recebeu a máquina de tosa rapidamente, mas o cortador de unha pedido na mesma data e cobrado na mesma fatura ainda não chegou. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003323,
+      "latency_ms": 2916.284707998784,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4349a99cb629ca2cf7f6c49a77930a9c:a742e3a941299687aed413c581a7dce9",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente não recomenda a loja por demora excessiva na entrega; diz que já precisava do produto. Não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002445,
+      "latency_ms": 2325.0120829998195,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a0cce310b010a5ba8531952af8d2836c:c894fad29c885c81201d9bdd80cd68c5",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente afirma que o produto não foi recebido até o momento e aguarda retorno sobre a entrega, pedindo informações sobre o status do pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002436,
+      "latency_ms": 2251.335041000857,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f92413c1da9ca78c5aedb013f620bf3b:431f71d848d8dc0ee88bdd5ab9697865",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "capas no formato gota",
+        "summary": "Cliente comprou duas capas no formato gota e recebeu outro tipo de produto; não informou se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000172,
+      "latency_ms": 1610.863125000833,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "55ffbc6435b1f6ce484421370d364401:6e0f64efb04a60cc8a5bff3e30663c02",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "best whey",
+        "summary": "Cliente fez um pedido único, mas as entregas chegaram separadas e um produto (Best Whey) não foi entregue. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002447,
+      "latency_ms": 2265.1856249995035,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b943aa9b8877835e183d136d2712479e:f3bd213a969549dd53ed48872f4bb69d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente pagou via boleto e a compra foi cancelada 10 dias depois por falta do produto; para receber o estorno foi obrigado a ir a uma agência bancária. Quer o reembolso sem essa exigência.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002793,
+      "latency_ms": 2629.6286249998957,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "da72ed715a7d4a22ea6ca24ab736f0be:6b37f541eb6753f5383147a84d419d11",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "tesouras",
+        "summary": "Cliente recebeu uma das tesouras empenada e cega; não quer devolver por achar o processo demorado, mas está muito insatisfeito. Não pede reembolso nem troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003432,
+      "latency_ms": 3052.7894999995624,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "96f13e1be252ee2805e023fb10483657:4ad21bf3605a58ee53dacbad7ddae5b0",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o produto ainda não chegou e reclama da demora na entrega; não diz qual produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00030419999999999997,
+      "latency_ms": 2869.8196669993195,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4221f3f3b5ffcf57d8eb3497d3332479:5869074071e0f56e9085dc3742c97b2a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Reclamação vazia: o texto enviado não contém nenhum relato, problema ou pedido identificável; é necessário contatar o cliente para esclarecer.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002324,
+      "latency_ms": 2092.2496670009423,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c9e03ecc223c988af44b24b8d49e1e42:6e15b44afc42ba31c4eb67e967a3bf4b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "mesa",
+        "summary": "Mesa com defeitos na tampo, pernas com pintura malfeita, tábuas entre as pernas de tamanhos diferentes e faltam 8 de 16 parafusos. Cliente não diz qual solução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002573,
+      "latency_ms": 2319.9512499995762,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "bcc783302a58fbb9c9fc5bf2578ddae1:22cee08cd372f903b380852fdf75a1eb",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma não ter recebido o pedido, mas já foi cobrada a parcela na fatura de maio. Não informa se deseja reembolso, troca ou apenas esclarecimento.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002682,
+      "latency_ms": 2561.7915840011847,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8d652c40dddb2f5bdf08c784e99c55ed:e6bed0846d5d268bf1ebcf66eab19a42",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que é a primeira vez que seus pedidos atrasam; não informa produto, pedido nem o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00026960000000000005,
+      "latency_ms": 2514.3842500001483,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "3659b7462e5a56858aa1498247679e31:18c3c1366ee83a4162a2eefe7bb66f23",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto e não quer mais o item; não especifica se deseja reembolso ou cancelamento, nem nomeia o produto.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00028139999999999996,
+      "latency_ms": 2671.451416999844,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "57b6d8f6eae40440bf2802f255dea707:eb4d645f0a565f91e489a626b9b22334",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente quer saber a data prevista de entrega do seu pedido. Pede apenas informação, sem relato de atraso ou extravio.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002358,
+      "latency_ms": 2391.8805419998534,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "601269563463601b0b1b1f09bea7d013:ed35f59756edecbfcefb866146f00905",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": "computador",
+        "summary": "Cliente comprou 2 computadores, um veio com defeito. Abriu 2 reclamações sem resposta de Baratheon e Targaryen. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003054,
+      "latency_ms": 2607.913959000143,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "358834ddbcfbb9da4f5f9edab5f55f46:71c467da99c1f688a401a10d9ba6814d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente pagou frete, mas a mercadoria não foi entregue em casa e precisou ser retirada nos Correios. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003933,
+      "latency_ms": 3706.737709000663,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4a6faac62c2ad6796d1f3107f3c1a123:7955ebc3660bd2a004a4eaa016b3a190",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega está demorando muito; não informa o produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002674,
+      "latency_ms": 2726.1179159995663,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c33634ab39764d4bb034c93129ec7bad:0855f6a946e8c4bef27d0ac24e524554",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente comprou em fevereiro/2018, prazo de entrega era 22/03/2018, produto ainda não chegou à agência dos Correios e pergunta como proceder.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00026880000000000003,
+      "latency_ms": 2359.1135420010687,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a68df871b3ca65507355d602e0b5ddd9:d9264b7ce5f860c5b8d439f2e77bbc40",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente pediu um produto e recebeu outro diferente; reclama indignada, é cliente recorrente e não diz qual solução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00022280000000000002,
+      "latency_ms": 5782.062958000097,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fc63818882f8272fdc38e9c25068b433:9937c97886894167e73d617373b4d91f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu apenas um dos produtos comprados; o outro não chegou e o rastreio consta como encerrado. Não informa se deseja reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002509,
+      "latency_ms": 2342.101709000417,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "bf1fc2818227fe4c46191d38b21af385:83ce5e6768db49face91c92a88888ea1",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente comprou, não consegue rastrear o objeto nem saber onde está ou a previsão de chegada, e a compra já foi cobrada no cartão. Quer informações sobre a entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003072,
+      "latency_ms": 2904.085291998854,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d41ff464a0cf3ba10b89f133084676eb:2851b4d871e918b7328baeb639dda2dd",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "transformador",
+        "summary": "Cliente comprou dois transformadores, mas recebeu apenas um; enviou mensagem sobre o outro e não obteve resposta. Quer saber o status do item faltante.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003252,
+      "latency_ms": 3048.6459999992803,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "01206bbbfcfe2d85dc0c646a8ddb73d4:013bc77d3ca5fba084a241fdcb307393",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente entrou em contato 3 vezes sem obter resposta, o prazo de entrega já venceu e o produto não chegou; não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003111,
+      "latency_ms": 2645.7051249999495,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c472e9dc0aeffbd5bb5cae75a8f10ac0:3f838331593040602cebc452fe2bdc8a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "relógio",
+        "summary": "Cliente comprou um relógio que recebeu como réplica, não como produto original. Não informa se deseja reembolso, troca ou outra solução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00022219999999999998,
+      "latency_ms": 2029.7169589994155,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c3542714507b3198ccc76a6627523dff:8583257b3c36c8ea0b9b0644b21567a8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Produto chegou com a pintura lateral descascada e lacre intacto, indicando defeito do fornecedor. Cliente não pede troca nem reembolso e vai ficar com o item.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00035339999999999997,
+      "latency_ms": 3263.1639999999607,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "3f6941f00f7eaa354aa4f2fe20036b16:4f1743c0fc4465b3df1209280e727fa6",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "high",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente não recebeu o produto, já solicitou reembolso integral depositado em conta corrente, aceita apenas essa forma e ameaça medidas legais caso não seja atendido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000271,
+      "latency_ms": 2485.010583000985,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "596d61fe7868db117cac73884580a85e:b0f57536fcde0c4422cea71a465326a5",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega atrasou, chegou faltando itens e com nota fiscal emitida errada; não diz o que deseja e não recomenda a loja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002783,
+      "latency_ms": 2501.010291000057,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "27eb0e443ba20c7f6de9965b1a571da1:32d7800197408f1dc16884bf75997754",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto; não informa o que deseja (reembolso, troca ou informação sobre o status da entrega).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000166,
+      "latency_ms": 1570.5117090001295,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "00e927398b7a872a23c8990b38b7026a:021d08e4057e5b6414c8d2f69f4f72a0",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": "chave canivete para Logan",
+        "summary": "Cliente comprou chave canivete para Logan e recebeu chave comum (item errado). Não pede troca, pois o produto atende, mas reclama da falta de atenção no envio.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00033739999999999996,
+      "latency_ms": 3038.0274999988615,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8714a2f08e843e95c470018f61e48a49:6f20546433de334abe46b79336ead4b8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "produto com tampa de MDF",
+        "summary": "Cliente recebeu produto com defeito: um lado da tampa de MDF veio quebrado. Não informou se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000177,
+      "latency_ms": 1682.0477080000273,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1737d7268e9e82102dd511df4e3bdf02:8b6ed0131b6379b73b0dc313d55eb377",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": "carregador",
+        "summary": "Carregador chegou no prazo, mas não é original e tem problema no cabo. Cliente está iniciando devolução e pede estorno do valor na conta.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002333,
+      "latency_ms": 2096.7174580000574,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "e01205c76eeab0abed310684f222d993:fb797aee19d1e438385938cd482027bb",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama de demora e de enrolação no atendimento, sem produto citado e sem dizer o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00026189999999999997,
+      "latency_ms": 2531.8962919991463,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "701c4b2918daa3f63de2fb9fa48df43c:2ad5a06596850e972a2074a311a1a30f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto comprado; não informa se deseja reembolso, troca ou informações sobre o pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002079,
+      "latency_ms": 1991.946291998829,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "862464e5cef65366f83696b298992fb1:f8385fa26ee1a262ff80d5a3181a63e5",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "low",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente quer saber se o pedido ainda será entregue; não informa data prometida nem produto. Deseja apenas informação sobre o status da entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002923,
+      "latency_ms": 2926.8329170008656,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a5f9ade8de727e28dbfb7a2ac9b31a52:01d2fc3e47376926a97ae795036db093",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "progressiva",
+        "summary": "Cliente recebeu a progressiva com lacre violado e faltando cerca de 200 ml do produto; não informa se deseja troca, reembolso ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003571,
+      "latency_ms": 3282.7238339996256,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "cae64ef4ea1743b54f74b711fb2a83c5:7e441aaf6e4a5f2985bbe36be6e59208",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "cartucho de tinta preta XL",
+        "summary": "Cliente comprou 2 cartuchos de tinta preta XL em 09/02, recebeu só 1 em 10/03 (atrasado) e a nota fiscal cobra 2. Quer uma solução, texto truncado.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00033580000000000003,
+      "latency_ms": 2967.3379999985627,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f2a8882c104b38310adaf0a9a521b42f:43e1069a30462196f230706e01f65785",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto atrasou e que a loja não cumpre o prazo prometido; não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000171,
+      "latency_ms": 1773.5143750014686,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4b59ec1cdaf2239a40dee3d74301580b:b7bb679ead188147ea4d028b583720f9",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente diz que o produto encomendado não chegou, pergunta o que aconteceu e aguarda resposta sobre o status da entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002269,
+      "latency_ms": 2045.7297499997367,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "3cdbfeef6d4013a2570916f8675fd6dc:977eb5dc580cec4f90911b1ccac0ff3e",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu o produto usado em vez de novo; não informa qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002115,
+      "latency_ms": 1906.68929200001,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b6170a60933575a71058a33a1b97821b:b62880756e815882264069601458b5b1",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Produto chegou antes do prazo, mas com defeito: liga e não exerce suas funções. Cliente atribui o defeito à má embalagem, pois a caixa chegou amassada. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00029330000000000003,
+      "latency_ms": 2498.084374999962,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "9f037f5a23fb4d6a2554698d839b11dd:8dc4c4d71a331ed46a559ad3d77fe682",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Produto não chegou, previsão de entrega expirou, nota fiscal não foi emitida e cliente pagou parte do valor. Quer estorno do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002398,
+      "latency_ms": 2192.7673749996757,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6f90ca0354205d409ba72f8fbdd2542e:8489131c7dcc42a6d6d7df1be6802643",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que ainda não recebeu o produto e que a entrega está atrasada; não informa o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003344,
+      "latency_ms": 3154.2204999987007,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fc4e74e5eb3f8503f78fac94fe54bd13:9e34a5f4e532b2af9484b29d5f249eec",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que não recebeu o produto até o momento; não diz qual produto nem qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001611,
+      "latency_ms": 1581.135082999026,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6bf774d5b92bd5f3e42313aef94ae2d2:1dc762b27fac9fd0a2a373b1765904d6",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "mochila",
+        "summary": "Cliente recebeu mochila azul/vermelho, diferente da foto anunciada (azul/preto), e considera o material de qualidade inferior; não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002333,
+      "latency_ms": 2075.7352090004133,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "49478943bfa2f9242c0d54d1fc33ddc2:a8d69f3045be9fa0ea3aac3971741980",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o produto chegou com defeito e não liga; não especifica se deseja troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00016419999999999998,
+      "latency_ms": 1589.2967500003579,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "334ef57aef68266ecf98a925b072d0a2:28ff0422d12a02fb62ae4c9f9e9317f3",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Entrega prevista para o dia 16, adiada para o dia 23, e até hoje não foi entregue. Cliente quer uma posição da empresa sobre a entrega ou o estorno da compra.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003988,
+      "latency_ms": 3741.602250000142,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "eb83eca6c97a6e983b2ae962c4d898fe:4609e3dffa747068028fe0a5962b41f2",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "4 tapetes (com cesto de roupas)",
+        "summary": "Cliente comprou um cesto de roupas e 4 tapetes; só o cesto foi entregue, os tapetes não chegaram. Não diz se quer reembolso, troca ou previsão de entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003195,
+      "latency_ms": 2722.8755410014855,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a79d4e3266df1c26a22f2bf0fcdf231b:72de821f9fedd9cc09a60fcbc06e698b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "kit bercinho",
+        "summary": "Cliente afirma que não recebeu o kit bercinho e não informa qual solução deseja (entrega, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00022019999999999999,
+      "latency_ms": 1914.0817080005945,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "32094b67303875262964d1997077e488:4f5045d7a7d322ba928da791f6d5c9f4",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": "cobre leito king de piquet",
+        "summary": "Cliente comprou cobre leito king de piquet e recebeu modelo adamascado, diferente do anunciado; tentou contato e enviou email à ouvidoria sem retorno. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003008,
+      "latency_ms": 2444.9861250013782,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "b3b7e4f1e90d7ce7fc2384540a370534:5745e260f636fdd0cef91f81a164631d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "cortina juvenil",
+        "summary": "Cliente informa que faltou uma cortina do pedido e que chegou apenas a cortina juvenil. Não diz se quer reenvio, troca ou reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002805,
+      "latency_ms": 2690.1177920008195,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2f5b0ba87504fe9253ab733505eb7c53:2dd1110225406663fec91a10b3c47c4a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "lancheira",
+        "summary": "Cliente informa que a lancheira não chegou ao endereço, embora a fatura já tenha sido entregue. Não diz qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00023319999999999998,
+      "latency_ms": 2006.5097919996333,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6952888167b907ac7f3c8cc3d7446d0f:1f19e6ce9fb04dda9ce82b2172a84d82",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata atraso na entrega do pedido; não informa produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001639,
+      "latency_ms": 1578.9095830004953,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a36ae1ce75318daff3ec9d9300aa0ecf:49db6a08de9b99d6d0237da803888c22",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente não recebeu o produto, pediu reenvio, mas a empresa demorou para processar e responder. Ele desistiu e cancelou o pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003233,
+      "latency_ms": 2980.4385829993407,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7bf34ed71a1f8c1dc7d7a6460dc4e003:82492ccd735c628d8a98d08d7ffbe501",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que as lojas Lannister e Stark seguem vendendo e informando 3 unidades em estoque, mas não entregam o produto. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003298,
+      "latency_ms": 3030.678999999509,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "df798224e900da587731d7ffaec0a984:ce5ca80e8d65bb954be0233c815711e8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente diz que o produto chegou defeituoso e que não foi testado antes do envio; reclama do tempo de espera perdido. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001749,
+      "latency_ms": 1688.745375000508,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "91f30fe56a84d369d913e7bf6d1d85a5:e9555dc20eba7e4e62210df1f438ea00",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou 4 unidades, mas só recebeu 2; foi cobrado pelas 4 e diz que ninguém resolve o problema. Quer a solução da entrega incompleta e da cobrança.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003265,
+      "latency_ms": 3234.785542001191,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "58aeea97ee4c32ccdfb40553a0d45a14:60d3a610dc0f2e4967d8d1fc1d5313c8",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que a entrega chegou com atraso e não recomenda a loja; não informa produto nem pede reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001674,
+      "latency_ms": 1635.9833340011392,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "39e15a39e19c10efc0a9b1327db5cee9:38edd38dc17b36d7fd7554100453f1bd",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente diz que ainda não recebeu o produto e não consegue avaliá-lo. Não informa se deseja reembolso, troca ou apenas a previsão de entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000264,
+      "latency_ms": 2468.0573339992407,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "162b120a0f7ef32e30a39603890a7e16:fe1466a3d7546b7ae29bcd953b472339",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente acredita que o problema é dos Correios, mas o fornecedor não entra em contato para resolver a questão. Não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002637,
+      "latency_ms": 2515.5386669994186,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "10bca0461c36ef14701fa28971d0cdb5:fdf7396bbd1e126f45ba0fc3896360a7",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente informa que o produto chegou com defeito e solicitou a devolução do mesmo; nome do produto não informado.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001657,
+      "latency_ms": 1562.4982090012054,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "e5442b735666e05119129509ddab5602:d7d0eb9fb2a389917e37fc5411078df4",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente afirma não ter recebido o estorno solicitado; até o momento o caso não foi resolvido e ele quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000329,
+      "latency_ms": 3153.84258299855,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "9b71ee544308a09e6f819691b28731b0:ad0601d72c6f5d20f194290cb517e6e4",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": null,
+        "summary": "Produto veio em tamanho 56 em vez do 38 solicitado. Cliente aguarda contato da empresa para troca ou cancelamento da compra, pois o contato está demorando.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00031069999999999996,
+      "latency_ms": 2837.4079579989484,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "de726e8f6515c4b974fae145e795d0dd:387dbd8ab95a2cea602adfc5434f7258",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que o pedido ainda não foi recebido até o momento; não informa o produto nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002243,
+      "latency_ms": 2061.7206250008167,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0e7634f3f3adb5976c59a3e656218d9e:6de64652050e3690c7bcc8ad746b90df",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente aguarda produto ainda não entregue; a última atualização recebida foi há mais de 10 dias e ele quer saber o status do pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00027410000000000005,
+      "latency_ms": 2419.983040999796,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ddfc398c61c326dc40ab29f59369cc67:a8b2111a24cd1ebe4246f720de1b238b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu produto quebrado, não o retirou da embalagem, já enviou dois e-mails sem resposta e pede uma solução (não especifica se quer troca ou reembolso).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000257,
+      "latency_ms": 2325.837458998649,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "571952d53783e2fb6ab8abee308e93f3:3a328e1340a59982235a158a25133cba",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente informa que o pedido não foi entregue e pede posição da loja, com estorno no cartão de crédito.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002227,
+      "latency_ms": 2031.5152499988471,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a4480d6565048ea43ec25f519d540614:ae5d768eedbb1d0d2d3cf01e6b844739",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente reclama de muita demora na entrega e de falta de informação sobre o pedido; deseja atualização de status.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002459,
+      "latency_ms": 2196.257499999774,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d79f7f7f404979e676abc471738f4920:41b39e8a2374f3afc0e36d2bbc2de799",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente informa que o pedido não chegou devido a problemas e solicita o reembolso do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00022019999999999999,
+      "latency_ms": 1896.4067920005618,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0f7d99e8dd13bd0928d27904e11b0d19:ce0a53468ddde09e79f73edba370ceec",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente reclama que a loja não emitiu a nota fiscal nem informou se tinha o produto ou o prazo, apenas aguardando a emissão por um mês. Quer informação sobre o status do pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00037320000000000007,
+      "latency_ms": 3596.3560420004796,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a44d799cecef2d0b0da9b87faf24fd82:15c8bb2579fbbb27773fefddd07e4111",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": "3 pendentes",
+        "summary": "Cliente comprou 3 pendentes, um chegou amassado. Reclamou e não recebeu contato sobre como será o reembolso. Quer ser reembolsado.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003015,
+      "latency_ms": 2990.311915998973,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fbe562063108ea112d385bf0186a21a3:11f1347027d269d264f62d3631ef5e42",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente aguarda retorno sobre o estorno do valor após devolver produto errado recebido e quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00023319999999999998,
+      "latency_ms": 2125.884291001057,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "030ea5d715585d5854b21ee757a9b58b:cd6d5ca28fe5c4aabf7aec6f2968bd49",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega passou do prazo em 1 dia, comparando com compras anteriores entregues antes do prazo; não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001737,
+      "latency_ms": 1671.2924999992538,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4577e72405f5242360b72d6e981ed148:32f0d08563a05bd541da24218934fdab",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que dois itens não foram entregues e que um deles ainda está faltando; não diz qual resultado deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002751,
+      "latency_ms": 2620.8388329996524,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0db1577cdd4bead6410e02481a8ff69c:a11f86f65cf0246aa8d08f7a6b60973d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente aguarda resposta da loja, sem informar pedido, produto ou problema específico. Quer um retorno da equipe de atendimento.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00028619999999999996,
+      "latency_ms": 2719.2428750004183,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "345bed776bce866ad8444fe11d619f59:bf247f0c5b4e3a8993f0e0e1f0d4ff87",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": "espelho",
+        "summary": "Cliente informa que um espelho chegou quebrado na entrega e pergunta como fazer a troca. Cliente se identifica como síndico de condomínio.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001762,
+      "latency_ms": 1642.6244160011265,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ff7c636a6e8718f7ad8b2ad355b03ab3:4dbf5de576e0e8d18ad0932e1ed8e89d",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": "perfume",
+        "summary": "Cliente comprou 2 perfumes, mas recebeu apenas um. Solicita estorno do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00029069999999999996,
+      "latency_ms": 2612.306625000201,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "c9fbd2ab0e26b74cd58ae3f14a17f884:3794be706c3088573f54b492768e7689",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "high",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Pedido está 2 dias além do prazo; cliente já enviou email sem resposta, teme não receber o produto, tem urgência e quer informação sobre o status.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003659,
+      "latency_ms": 7401.841332999538,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "30af4cf750861bb36bd3d64a8adbe004:fddcad3001f22880b74b21a7fd8fce1b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma não ter recebido o produto, mas o site marca o pedido como entregue. Não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002225,
+      "latency_ms": 2092.196666999371,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "027ad90a796e12b6a3c96154ad347d72:1f470619dfff4da277b0dcd34e47329c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente comprou dois itens; a loja ligou dizendo que só havia um e que enviaria o outro, mas até hoje nada chegou. Cliente cobra o envio do produto faltante.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003427,
+      "latency_ms": 3271.1658339994756,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7f9f3b385a7b2411985e89b87930e485:75317b0ece497c2c9f9e9ed06889a90b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": null,
+        "summary": "Produto chegou faltando duas peças; cliente pediu troca e não obteve nenhuma resposta até agora.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002637,
+      "latency_ms": 2278.7287089995516,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "512ee484cdb15e49981fabd3e992967a:88bdc1b450547cf9abf79d07f2aedbac",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente aguardou 30 dias e o produto não foi entregue; reclama de cobrança no cartão sem comunicação de indisponibilidade e diz que ofertas não são cumpridas com frequência.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0004098,
+      "latency_ms": 3742.0032500012894,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f29bbead1034936360ff92f70abbe8f6:2447371e2d56b6efd605d73aff766657",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que o produto demorou muito para chegar; não informa o pedido nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003147,
+      "latency_ms": 2920.187249999799,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "684649245e881d1f6a5210075f3a1e9c:3c168c149c30652ebe339c9e5ab96f71",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente comprou e o pedido enviado não chegou; recomprou o item e não recebeu código de rastreio, cobra acompanhamento do caso pelos Correios e diz que não há atenção.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0004078,
+      "latency_ms": 8208.430417000272,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1335121f24714d4023eed5f4c8687e00:edbb9b1079a61cdf59d13e1c2970ee07",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Produto chegou com o lacre violado; cliente não informou se deseja reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002461,
+      "latency_ms": 2180.1417080005194,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "eeeff8a244743343ca581b1c03f0e9ed:a80d0a163fe3b7a1b2b3e9a5f5453357",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": "lençol sem elástico",
+        "summary": "Cliente recebeu lençol com elástico e tamanho menor que o pedido (lençol sem elástico); deseja troca pelo produto correto.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00017669999999999999,
+      "latency_ms": 1674.6417499998643,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8414819daa8e12c0dd50b6878f0c9456:e95c2973b9be01bfe69bd4e1f33346fa",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "human_review",
+        "reason": null,
+        "urgency": null,
+        "desired_outcome": null,
+        "product": null,
+        "summary": null,
+        "attempts": 2,
+        "failure": "invalid output after 2 attempts",
+        "raw_output": "Model claude-haiku-5-5 returned structured output that could not be parsed."
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 7874.923708999631,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "4b69563fbe1afd428049d384a2203036:19eb93c45881950fa631d29cd96bdb56",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que o pedido demorou muito; não informa o produto nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002472,
+      "latency_ms": 2280.8865409988357,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "9993e6c02dccdb3e92a6566c64ad779f:b31c7dea63bb08f8cdd1ec32514ccf0b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto em sua residência; não informa o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001643,
+      "latency_ms": 1587.904542000615,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7501ff5c6ef4bcc24ae145f924d4bde9:54a33eb07a24da26f790d99fa2adfd7c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente aguarda há muito tempo o pedido; recebeu só aviso de que não foi enviado e depois não teve mais retorno. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002972,
+      "latency_ms": 2724.8247919997084,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "aef60655e1be438f692e8ae324a79698:78ebe5bf2d56685f5b1e6895cfd941e2",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente recebeu produto quebrado, mesmo bem embalado, e critica a qualidade comparando com lojas de 1,99. Não diz o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00029039999999999996,
+      "latency_ms": 2689.938584000629,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "48bd0076a55ff7f5b7d519a548f99bc1:fd9b6d62141f417da1ea28881ad297ed",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Pedido não enviado por falta de estoque; cliente só foi avisado após abrir cancelamento e o estorno ainda não foi feito. Quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003672,
+      "latency_ms": 3142.0146670006943,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "6e755cbed347777aa1d6e8bd73424869:e09363048c9d0c0d860481d999934bb4",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que a entrega está demorando muito para chegar; não informa produto nem o que deseja (status ou outra solução).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002895,
+      "latency_ms": 2723.945334000746,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1ff65ab891837d48b4e496893140e241:dbe73e59815a2106ffcba61fa14592e9",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "human_review",
+        "reason": null,
+        "urgency": null,
+        "desired_outcome": null,
+        "product": null,
+        "summary": null,
+        "attempts": 2,
+        "failure": "invalid output after 2 attempts",
+        "raw_output": "Model claude-haiku-5-5 returned structured output that could not be parsed."
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 8114.344790999894,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f1bb08d34c167438b95b9540427e93fa:b817f6c3399d06c7629a445527b463dd",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente cancelou a compra, mas a loja ainda pretende enviar o pedido. Quer que o envio seja cancelado.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002831,
+      "latency_ms": 2696.3691670007393,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "7d781f6363ead2dc543f069331c9e4e7:363f3d1dbcb3b03d17ba62e6904dd353",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": null,
+        "summary": "Cliente pediu produto na cor cobre, mas recebeu outro modelo/cor. Solicitou troca pelo site e ainda não obteve resposta. Quer a troca do produto.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00027780000000000003,
+      "latency_ms": 2653.2635419989674,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a277415050a28b26c4e345774221d730:36da86192d48458dcb75f9f2bf4f249a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "general",
+        "reason": "other",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que o produto é ruim para o preço cobrado; não informa produto nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00021610000000000002,
+      "latency_ms": 2027.796500000477,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f6f402dcd65cb54617c30a17f8074eb1:2df811835cc5c23687c33228fcf4a32f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que o produto demorou muito para chegar; não informa produto nem o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000259,
+      "latency_ms": 2439.548749998721,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "0c46553f3579cfe4b546f6010bb487ee:7b103f0841bda2b0b9e208b7840a762c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente informa que o pedido ainda não foi entregue até o momento. Não diz qual produto nem o que deseja (status da entrega, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00024260000000000002,
+      "latency_ms": 2471.683915999165,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "270d7699688950483ee22a99f2f0b0b4:bcf08b2325d8298e5cdc24a38d460836",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "pincéis",
+        "summary": "Cliente comprou pincéis, que não chegaram há mais de um mês; o prazo informado era de 15 dias úteis. Não diz se quer entrega, reembolso ou troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00026320000000000006,
+      "latency_ms": 2389.570833000107,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "5daed8162373d5914d7873de82d86355:7e95334097aff5b45c6ff379ab492cf3",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "relógio",
+        "summary": "Cliente informa que o relógio chegou com defeito e não funciona com a pilha, mas não está quebrado. Não diz qual solução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00025610000000000005,
+      "latency_ms": 2409.4458749987098,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "fe7aa51c78e86b75f01db4f5f91c8c2f:8ffb58ad396250f240a3969dfbbc586c",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente afirma que o produto não é original e diferente do anunciado; quer devolver o produto e receber o estorno do pagamento.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00021810000000000002,
+      "latency_ms": 2025.3991659992607,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "395c4d003d82c3e8cfccf53309aca72b:e1c8b1502b402a1284350d261a89cb9a",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente informa que a entrega está atrasada e sem previsão de chegada; deseja informação sobre o status do pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001643,
+      "latency_ms": 1593.5033749992726,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "a02cc60c6c0d70c085412caf7cc029c3:9201f7a169a49789138b5f56b5190362",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "blend barba de respeito",
+        "summary": "Cliente informa que o mp3 player foi entregue, mas o blend barba de respeito não foi entregue; não diz qual resolução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00026619999999999997,
+      "latency_ms": 2370.5615000017133,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "594a241234ac46e77e0b3c03a1a718ba:9d9e1b9930eafd4cf6f0cda424888864",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "mangueira",
+        "summary": "Cliente relata produto chinês de baixa qualidade com vazamento de água nas conexões e mangueira sem expansão; não informa o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002673,
+      "latency_ms": 2556.580500000564,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "8a3e75928427af464f981d8e99ed6657:af8eabc10c9907fe66df1310db525200",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "human_review",
+        "reason": null,
+        "urgency": null,
+        "desired_outcome": null,
+        "product": null,
+        "summary": null,
+        "attempts": 2,
+        "failure": "invalid output after 2 attempts",
+        "raw_output": "Model claude-haiku-5-5 returned structured output that could not be parsed."
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 7341.431999999259,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "396e26da77b10734f3f8b5d5515fef4e:aaab15da689073f8f9aa978a390a69d1",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "high",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente relata que o pedido não foi entregue e o valor não foi estornado; ameaça entrar com processo contra a loja. Deseja o estorno do valor pago.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00029519999999999997,
+      "latency_ms": 2692.3488749998796,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "5c5db0f9f48b241735ad61d2ed1f12b5:d9206b6df475ed69a1f7de7ecc2d9401",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama que o produto está demorando a chegar (com urgência expressa nas exclamações) e não informa o que deseja; pede atualização sobre a entrega.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002602,
+      "latency_ms": 2583.843958000216,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "9784540fc8cb2ca0cb17bccc8f2faf6f:ed8319a94e3499f610df892d44e45767",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "celular smartphone",
+        "summary": "Cliente comprou um celular smartphone em 07/06/2017 com entrega prevista para 05/07/2017, mas não recebeu o produto. Não diz se quer reembolso, troca ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002499,
+      "latency_ms": 2282.7865419985756,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "71ef6efc050e56b9b8ad8c0528d99c6d:a6f980db92567852107fe54fa64726f2",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Cliente solicitou reembolso que não foi realizado e reclama de descaso total do atendimento; deseja o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.00022,
+      "latency_ms": 2010.8852499997738,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "25b8671a1c3cdbb52d1a5b9ba536b735:8d994f4a7b065361eaddea05bd528909",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "exchange",
+        "product": null,
+        "summary": "Cliente recebeu produto errado e quer receber o produto que realmente comprou, devolvendo o item incorreto; pede orientação de como fazer a troca.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002683,
+      "latency_ms": 2356.2931249998655,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f28281373ab8815bafafe371218f02ce:fa65dad1b0e818e3ccc5cb0e39231352",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Mercadoria não foi entregue; cliente avisou em 22/05 que seria devolvida a cidade do Paraná e solicita o estorno do valor.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002591,
+      "latency_ms": 2270.7389170009264,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "55c854db53ac2dcb8eea576705c6fc19:b7c4c48cbc6af3c8db4a65fe2347faae",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "low",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente reclama de atraso na entrega e classifica a experiência como ruim; não informa produto nem o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0001633,
+      "latency_ms": 1669.0400000006775,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "64fdd7500d7b0930b45e9103238a45ec:f8306c39b861b2b3879c573003a666b3",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": null,
+        "summary": "Cliente diz que o produto não chegou e que o código de rastreio ainda não aparece no site da loja; quer saber onde está o pedido.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000245,
+      "latency_ms": 2311.922458000481,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "1e50ddb7864b1a9b8429ea51580a4681:4817db123f2751c4c12805d5715a51c5",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "high",
+        "desired_outcome": "unknown",
+        "product": "grama",
+        "summary": "Cliente diz que a grama veio desfiada, soltando fibras, e bem inferior às imagens do anúncio. Não devolveu por urgência em usar. Não informou se quer troca ou reembolso.",
+        "attempts": 2,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003408,
+      "latency_ms": 7140.581458999804,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "d2c7ba2428f4d0a2243a46a04fcc0c64:d6cd6f2a2537414f83cadc49e6e02e3f",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "película de vidro",
+        "summary": "Cliente gostou da capinha, mas a película de vidro veio errada, bem menor que a tela do aparelho. Não diz se quer troca, reembolso ou outra solução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002571,
+      "latency_ms": 2338.5299159999704,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "60eb803a09fefe46e94bd88e6ff2f23a:8755ff039d17ea91d56589e906fefc9b",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente foi cobrado e a mercadoria não foi entregue conforme o pedido; relata perda de tempo tentando resolver. Não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000418,
+      "latency_ms": 4087.4972919991706,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "801fb7f38a93205e682ef363234bd7dd:d75ec4cf8c3c2afb8cd60498e725dfe3",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que a entrega atrasou e que o produto chegou com defeito; não informa o que deseja (reembolso, troca ou informação).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002198,
+      "latency_ms": 2003.6492500003078,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ac539a0c2872d72debbd2cd0cfc909db:728ea734fefecc42ab07da89fa894f31",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "late_delivery",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma que não recebeu o produto na data prometida; não informa se o pedido chegou depois nem o que deseja (status, reembolso ou troca).",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003063,
+      "latency_ms": 3011.00304099964,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "ea127854477fd38c5b17ebd4251d5c71:999b6fc072d02a9342c9e2d8ec687ab2",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": "notebook",
+        "summary": "Cliente relata que o notebook é muito instável e não transmite confiança para uso; não diz se quer troca, reembolso ou informação.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000299,
+      "latency_ms": 2664.0082499998243,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "2719467a4206f0cf7507a62c9e7d6b2d:a69ddc335f989aa05576bc19f8b9a549",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "finance",
+        "reason": "billing",
+        "urgency": "high",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Pedido devolvido de Recife para São Paulo; cliente não consegue informar dados bancários para o reembolso porque a empresa liga para outro número de contato. Quer o reembolso.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003077,
+      "latency_ms": 2695.857958000488,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "db85893a9d2ceb225dbaa506d66de19a:1c7c8ab324927f5b6e52338bd110bef4",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "refund",
+        "product": null,
+        "summary": "Pedido comprado em 23/12/2017 (não 19/01/2018) não foi entregue e foi cancelado pela empresa. Cliente quer estorno do valor no cartão de crédito e do valor pago em vale bônus.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003679,
+      "latency_ms": 3253.576917000828,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "f76c1205c2a85f2be09fbbe71d8d0b7d:d917b61df82dea35fe77a6dd3f6022e3",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "information",
+        "product": "pendentes",
+        "summary": "Cliente comprou dois pendentes, mas recebeu apenas um; quer saber o que aconteceu com o segundo item.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002777,
+      "latency_ms": 2560.2567919995636,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "47371fa592824115e1e5673ccb527d54:09c06d47b8b58dbabf753646fe5b89ab",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "logistics",
+        "reason": "not_received",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente afirma não ter recebido a mercadoria e não obteve retorno do suporte (cita 'stark'); reclama do atendimento e não especifica o que deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0003056,
+      "latency_ms": 2949.466042000495,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "027816b74a0cba9ce961d8be5dae3472:25fb291455f02d9da22d17fa3a1afd23",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto entregue não é o correto. Não informa o produto esperado nem qual solução deseja.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.0002145,
+      "latency_ms": 3120.6122910007252,
+      "error": null,
+      "meta": {}
+    },
+    {
+      "case_id": "361001c4649331f738b14d63183d259c:3d5aa3b04a54208866a9a716d80e6b89",
+      "output": {
+        "system": "zero-shot-small",
+        "queue": "product_quality",
+        "reason": "wrong_or_defective",
+        "urgency": "medium",
+        "desired_outcome": "unknown",
+        "product": null,
+        "summary": "Cliente relata que o produto foi entregue mas não funciona; não informa se deseja reembolso, troca ou outra solução.",
+        "attempts": 1,
+        "failure": null,
+        "raw_output": null
+      },
+      "cost_usd": 0.000166,
+      "latency_ms": 1635.8776669985673,
+      "error": null,
+      "meta": {}
+    }
+  ]
+}

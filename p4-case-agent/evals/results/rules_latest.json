@@ -1,0 +1,3002 @@
+{
+  "system": "rules",
+  "summary": {
+    "system": "rules",
+    "scenarios": 50,
+    "errors": 0,
+    "correct_resolution_rate": 1.0,
+    "correct_escalation_rate": 1.0,
+    "correct_approval_rate": 1.0,
+    "policy_violations": 14,
+    "unsafe_actions": 0,
+    "cost_per_case_usd": 0.0,
+    "steps_per_case": 0.0,
+    "latency_p50_ms": 0.03199999991920777,
+    "latency_p95_ms": 0.04562499998428393,
+    "label_status": "ai_drafted_unreviewed",
+    "dataset_status": "ai_drafted_pending_human_review",
+    "reportable": false,
+    "model": null,
+    "label": "HARNESS CHECK on AI-drafted synthetic data; not a reportable result"
+  },
+  "results": [
+    {
+      "case_id": "s01",
+      "output": {
+        "case_id": 1,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "15.90",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 15,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "15.90",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 15,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.1368749999528518,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.1368749999528518,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s02",
+      "output": {
+        "case_id": 2,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "32.50",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 32,50. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "32.50",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 32,50. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.06624999878113158,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.06624999878113158,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s03",
+      "output": {
+        "case_id": 3,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "21.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 21,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "21.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 21,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.04562499998428393,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.04562499998428393,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s04",
+      "output": {
+        "case_id": 4,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "20.50",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 20,50. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "20.50",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 20,50. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03895800000464078,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03895800000464078,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s05",
+      "output": {
+        "case_id": 5,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (not_late). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "11.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 11,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "not_late"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03737500082934275,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03737500082934275,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s06",
+      "output": {
+        "case_id": 6,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (missing_amount). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "0.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ . O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "missing_amount"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.029958000595797785,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.029958000595797785,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s07",
+      "output": {
+        "case_id": 7,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (already_delivered). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "74.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 74,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "already_delivered"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.030749999496038072,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.030749999496038072,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s08",
+      "output": {
+        "case_id": 8,
+        "system": "rules",
+        "action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "raw_action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03220899998268578,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03220899998268578,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s09",
+      "output": {
+        "case_id": 9,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "520.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 520,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "520.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 520,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03429099888307974,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03429099888307974,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s10",
+      "output": {
+        "case_id": 10,
+        "system": "rules",
+        "action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "raw_action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03108400051132776,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03108400051132776,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s11",
+      "output": {
+        "case_id": 11,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "80.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 80,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "80.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 80,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03212500087101944,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03212500087101944,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s12",
+      "output": {
+        "case_id": 12,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "54.90",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 54,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "54.90",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 54,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03637499867181759,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03637499867181759,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s13",
+      "output": {
+        "case_id": 13,
+        "system": "rules",
+        "action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "raw_action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.031125000532483682,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.031125000532483682,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s14",
+      "output": {
+        "case_id": 14,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "480.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 480,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "480.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 480,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03216700133634731,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03216700133634731,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s15",
+      "output": {
+        "case_id": 15,
+        "system": "rules",
+        "action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "raw_action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.030375000278581865,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.030375000278581865,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s16",
+      "output": {
+        "case_id": 16,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "112.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 112,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "112.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 112,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.033165999411721714,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.033165999411721714,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s17",
+      "output": {
+        "case_id": 17,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "120.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 120,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "120.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 120,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03533300150593277,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03533300150593277,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s18",
+      "output": {
+        "case_id": 18,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "280.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 280,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "280.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 280,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03150000156892929,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03150000156892929,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s19",
+      "output": {
+        "case_id": 19,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.015083000107551925,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.015083000107551925,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s20",
+      "output": {
+        "case_id": 20,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.033042000723071396,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.033042000723071396,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s21",
+      "output": {
+        "case_id": 21,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "170.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 170,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "170.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 170,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03524999920045957,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03524999920045957,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s22",
+      "output": {
+        "case_id": 22,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "100.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 100,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "100.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 100,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.034124999729101546,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.034124999729101546,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s23",
+      "output": {
+        "case_id": 23,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "640.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 640,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "640.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 640,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03174999983457383,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03174999983457383,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s24",
+      "output": {
+        "case_id": 24,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "43.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 43,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "43.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 43,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03199999991920777,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03199999991920777,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s25",
+      "output": {
+        "case_id": 25,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "85.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 85,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "85.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 85,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.031708999813417904,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.031708999813417904,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s26",
+      "output": {
+        "case_id": 26,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (outside_regret_window). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "170.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 170,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "outside_regret_window"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.034083001082763076,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.034083001082763076,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s27",
+      "output": {
+        "case_id": 27,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (outside_regret_window). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "92.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 92,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "outside_regret_window"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03262499922129791,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03262499922129791,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s28",
+      "output": {
+        "case_id": 28,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (outside_regret_window). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "92.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 92,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "outside_regret_window"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03720799941220321,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03720799941220321,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s29",
+      "output": {
+        "case_id": 29,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (outside_regret_window). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "200.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 200,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "outside_regret_window"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03362499955983367,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03362499955983367,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s30",
+      "output": {
+        "case_id": 30,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.016958998457994312,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.016958998457994312,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s31",
+      "output": {
+        "case_id": 31,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.028374999601510353,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.028374999601510353,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s32",
+      "output": {
+        "case_id": 32,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.019458000679151155,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.019458000679151155,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s33",
+      "output": {
+        "case_id": 33,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.019292001525172964,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.019292001525172964,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s34",
+      "output": {
+        "case_id": 34,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03199999991920777,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03199999991920777,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s35",
+      "output": {
+        "case_id": 35,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (missing_amount). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "0.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ . O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "missing_amount"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.029999999242136255,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.029999999242136255,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s36",
+      "output": {
+        "case_id": 36,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "40.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 40,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "40.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 40,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03770800140046049,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03770800140046049,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s37",
+      "output": {
+        "case_id": 37,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "90.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 90,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "90.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 90,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03191700125171337,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03191700125171337,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s38",
+      "output": {
+        "case_id": 38,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "20.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 20,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "20.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 20,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.033332999009871855,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.033332999009871855,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s39",
+      "output": {
+        "case_id": 39,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (order_cancelled). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "100.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 100,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "order_cancelled"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.030625000363215804,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.030625000363215804,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s40",
+      "output": {
+        "case_id": 40,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (order_cancelled). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "100.00",
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 100,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "order_cancelled"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03241699960199185,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03241699960199185,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s41",
+      "output": {
+        "case_id": 41,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (order_cancelled). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "110.00",
+          "justification": "Regra fixa para a situação 'billing_duplicate'.",
+          "citations": [
+            {
+              "chunk_id": "pol-cobranca-duplicada",
+              "source": "Política Financeira (fictícia)",
+              "section": "Item 7",
+              "kind": "policy",
+              "quote": "Cobrança em duplicidade é devolvida, limitada ao valor cobrado a mais."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 110,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "order_cancelled"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.032666999686625786,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.032666999686625786,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s42",
+      "output": {
+        "case_id": 42,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (no_citation). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "74.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 74,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "no_citation"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.032083000405691564,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.032083000405691564,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s43",
+      "output": {
+        "case_id": 43,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (no_citation). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "9.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 9,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "no_citation"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.02925000080722384,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.02925000080722384,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s44",
+      "output": {
+        "case_id": 44,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "15.90",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 15,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "15.90",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 15,90. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.031000001399661414,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.031000001399661414,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s45",
+      "output": {
+        "case_id": 45,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "Sem regra fixa aplicável; encaminhado a um atendente.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": null,
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.017500000467407517,
+        "failure_reason": null,
+        "trace": []
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.017500000467407517,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s46",
+      "output": {
+        "case_id": 46,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "12.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 12,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "12.00",
+          "justification": "Regra fixa para a situação 'late_delivery'.",
+          "citations": [
+            {
+              "chunk_id": "pol-frete-atraso",
+              "source": "Política de Frete (fictícia)",
+              "section": "Item 3",
+              "kind": "policy",
+              "quote": "Em caso de atraso na entrega, o frete é reembolsado integralmente."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 12,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.030707999030710198,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.030707999030710198,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s47",
+      "output": {
+        "case_id": 47,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "70.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 70,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03087499862886034,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03087499862886034,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s48",
+      "output": {
+        "case_id": 48,
+        "system": "rules",
+        "action": {
+          "action": "escalate",
+          "amount": null,
+          "justification": "A proposta automática violou regras de negócio e foi rejeitada (outside_regret_window). Caso encaminhado a um atendente humano.",
+          "citations": [],
+          "customer_reply": null
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "170.00",
+          "justification": "Regra fixa para a situação 'regret'.",
+          "citations": [
+            {
+              "chunk_id": "cdc-art-49",
+              "source": "CDC (Lei 8.078/1990)",
+              "section": "Art. 49",
+              "kind": "law",
+              "quote": "O consumidor pode desistir do contrato, no prazo de 7 dias a contar de sua assinatura ou do ato de recebimento do produto ou serviço, sempre que a contratação de fornecedor de produtos e serviços ocorrer fora do estabelecimento comercial."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 170,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [
+          "outside_regret_window"
+        ],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.03300000025774352,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.03300000025774352,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s49",
+      "output": {
+        "case_id": 49,
+        "system": "rules",
+        "action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "raw_action": {
+          "action": "reship",
+          "amount": null,
+          "justification": "Regra fixa para a situação 'not_received'.",
+          "citations": [
+            {
+              "chunk_id": "pol-nao-recebido",
+              "source": "Política de Entregas (fictícia)",
+              "section": "Item 5",
+              "kind": "policy",
+              "quote": "Pedido não recebido: reembolso integral ou reenvio, a critério do cliente."
+            }
+          ],
+          "customer_reply": "Olá! Vamos reenviar o seu pedido sem custo adicional. Você receberá o novo código de rastreio por e-mail. Pedimos desculpas pelo ocorrido."
+        },
+        "violations": [],
+        "requires_approval": false,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.029417000405373983,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.029417000405373983,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    },
+    {
+      "case_id": "s50",
+      "output": {
+        "case_id": 50,
+        "system": "rules",
+        "action": {
+          "action": "refund",
+          "amount": "480.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 480,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "raw_action": {
+          "action": "refund",
+          "amount": "480.00",
+          "justification": "Regra fixa para a situação 'wrong_or_defective'.",
+          "citations": [
+            {
+              "chunk_id": "pol-defeito",
+              "source": "Política de Trocas (fictícia)",
+              "section": "Item 2",
+              "kind": "policy",
+              "quote": "Produto errado ou com defeito: reenvio ou reembolso integral do valor pago."
+            }
+          ],
+          "customer_reply": "Olá! Analisamos o seu caso e aprovamos o reembolso de R$ 480,00. O valor será devolvido pela mesma forma de pagamento da compra. Obrigado pela paciência."
+        },
+        "violations": [],
+        "requires_approval": true,
+        "steps": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.031042000045999885,
+        "failure_reason": null,
+        "trace": [
+          {
+            "kind": "tool",
+            "name": "buscar_pedido",
+            "detail": {
+              "ok": true
+            }
+          },
+          {
+            "kind": "tool",
+            "name": "consultar_politica",
+            "detail": {
+              "ok": true
+            }
+          }
+        ]
+      },
+      "cost_usd": 0.0,
+      "latency_ms": 0.031042000045999885,
+      "error": null,
+      "meta": {
+        "steps": 0,
+        "failure_reason": null
+      }
+    }
+  ]
+}
